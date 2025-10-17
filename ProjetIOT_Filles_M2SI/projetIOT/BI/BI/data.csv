@@ -1,0 +1,1026 @@
+Âge,Sexe,Type de douleur thoracique,Pression artérielle au repos,Cholestérol sérique,Glycémie à jeun > 120 mg/dl,Résultats ECG au repos,Fréquence cardiaque maximale,Angine induite par exercice,Dépression ST induite par exercice,Pente du segment ST,Nombre vaisseaux majeurs colorés,Thalassémie,Diagnostic,ID Patient,Nombre total de patients,Âge Moyen,Cholestérol Moyen,Nombre Total de Patients,Patients atteints de Maladie Cardiaque
+52,Homme,Angine typique,125,212,Non,Anomalie ST-T,168,Non,1.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,1,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,140,203,Oui,Normal,155,Oui,3.1,Ascendante,0,Défaut grave,Pas de maladie cardiaque,2,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,145,174,Non,Anomalie ST-T,125,Oui,2.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,3,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,148,203,Non,Anomalie ST-T,161,Non,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,4,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,138,294,Oui,Anomalie ST-T,106,Non,1.9,Plate,3,Défaut réversible,Pas de maladie cardiaque,5,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,100,248,Non,Normal,122,Non,1.0,Plate,0,Défaut réversible,Maladie cardiaque,6,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,114,318,Non,Hypertrophie ventriculaire,140,Non,4.4,Ascendante,3,Défaut fixe,Pas de maladie cardiaque,7,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,160,289,Non,Normal,145,Oui,0.8,Plate,1,Défaut grave,Pas de maladie cardiaque,8,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,120,249,Non,Normal,144,Non,0.8,Descendante,0,Défaut grave,Pas de maladie cardiaque,9,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,122,286,Non,Normal,116,Oui,3.2,Plate,2,Défaut réversible,Pas de maladie cardiaque,10,1025,54.43414634146342,246.0,1025,526
+71,Femme,Angine typique,112,149,Non,Anomalie ST-T,125,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,11,1025,54.43414634146342,246.0,1025,526
+43,Femme,Angine typique,132,341,Oui,Normal,136,Oui,3.0,Plate,0,Défaut grave,Pas de maladie cardiaque,12,1025,54.43414634146342,246.0,1025,526
+34,Femme,Angine atypique,118,210,Non,Anomalie ST-T,192,Non,0.7,Descendante,0,Défaut réversible,Maladie cardiaque,13,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,298,Non,Anomalie ST-T,122,Oui,4.2,Plate,3,Défaut grave,Pas de maladie cardiaque,14,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,128,204,Oui,Anomalie ST-T,156,Oui,1.0,Plate,0,Normal,Pas de maladie cardiaque,15,1025,54.43414634146342,246.0,1025,526
+34,Femme,Angine atypique,118,210,Non,Anomalie ST-T,192,Non,0.7,Descendante,0,Défaut réversible,Maladie cardiaque,16,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,140,308,Non,Normal,142,Non,1.5,Descendante,1,Défaut réversible,Maladie cardiaque,17,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,124,266,Non,Normal,109,Oui,2.2,Plate,1,Défaut grave,Pas de maladie cardiaque,18,1025,54.43414634146342,246.0,1025,526
+50,Femme,Angine atypique,120,244,Non,Anomalie ST-T,162,Non,1.1,Descendante,0,Défaut réversible,Maladie cardiaque,19,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,140,211,Oui,Normal,165,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,20,1025,54.43414634146342,246.0,1025,526
+60,Homme,Douleur non-angineuse,140,185,Non,Normal,155,Non,3.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,21,1025,54.43414634146342,246.0,1025,526
+67,Femme,Angine typique,106,223,Non,Anomalie ST-T,142,Non,0.3,Descendante,2,Défaut réversible,Maladie cardiaque,22,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,104,208,Non,Normal,148,Oui,3.0,Plate,0,Défaut réversible,Maladie cardiaque,23,1025,54.43414634146342,246.0,1025,526
+63,Femme,Douleur non-angineuse,135,252,Non,Normal,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,24,1025,54.43414634146342,246.0,1025,526
+42,Femme,Douleur non-angineuse,120,209,Non,Anomalie ST-T,173,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,25,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,145,307,Non,Normal,146,Oui,1.0,Plate,0,Défaut grave,Pas de maladie cardiaque,26,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,130,233,Non,Anomalie ST-T,179,Oui,0.4,Descendante,0,Défaut réversible,Maladie cardiaque,27,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine atypique,136,319,Oui,Normal,152,Non,0.0,Descendante,2,Défaut réversible,Pas de maladie cardiaque,28,1025,54.43414634146342,246.0,1025,526
+56,Homme,Douleur non-angineuse,130,256,Oui,Normal,142,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,29,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,180,327,Non,Hypertrophie ventriculaire,117,Oui,3.4,Plate,0,Défaut réversible,Pas de maladie cardiaque,30,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,120,169,Non,Anomalie ST-T,144,Oui,2.8,Ascendante,0,Défaut fixe,Pas de maladie cardiaque,31,1025,54.43414634146342,246.0,1025,526
+50,Femme,Angine atypique,120,244,Non,Anomalie ST-T,162,Non,1.1,Descendante,0,Défaut réversible,Maladie cardiaque,32,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,130,131,Non,Anomalie ST-T,115,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,33,1025,54.43414634146342,246.0,1025,526
+70,Homme,Douleur non-angineuse,160,269,Non,Anomalie ST-T,112,Oui,2.9,Plate,1,Défaut grave,Pas de maladie cardiaque,34,1025,54.43414634146342,246.0,1025,526
+50,Homme,Douleur non-angineuse,129,196,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,35,1025,54.43414634146342,246.0,1025,526
+46,Homme,Douleur non-angineuse,150,231,Non,Anomalie ST-T,147,Non,3.6,Plate,0,Défaut réversible,Pas de maladie cardiaque,36,1025,54.43414634146342,246.0,1025,526
+51,Homme,Asymptomatique,125,213,Non,Normal,125,Oui,1.4,Descendante,1,Défaut réversible,Maladie cardiaque,37,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,138,271,Non,Normal,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,38,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,128,263,Non,Anomalie ST-T,105,Oui,0.2,Plate,1,Défaut grave,Maladie cardiaque,39,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,128,229,Non,Normal,150,Non,0.4,Plate,1,Défaut grave,Pas de maladie cardiaque,40,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,160,360,Non,Normal,151,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,41,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,120,258,Non,Normal,147,Non,0.4,Plate,0,Défaut grave,Maladie cardiaque,42,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,130,330,Non,Normal,169,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,43,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,120,249,Non,Normal,144,Non,0.8,Descendante,0,Défaut grave,Pas de maladie cardiaque,44,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine atypique,132,342,Non,Anomalie ST-T,166,Non,1.2,Descendante,0,Défaut réversible,Maladie cardiaque,45,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine typique,140,226,Non,Anomalie ST-T,178,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,46,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,135,203,Non,Anomalie ST-T,132,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,47,1025,54.43414634146342,246.0,1025,526
+66,Femme,Angine typique,178,228,Oui,Anomalie ST-T,165,Oui,1.0,Plate,2,Défaut grave,Pas de maladie cardiaque,48,1025,54.43414634146342,246.0,1025,526
+66,Femme,Douleur non-angineuse,146,278,Non,Normal,152,Non,0.0,Plate,1,Défaut réversible,Maladie cardiaque,49,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,117,230,Oui,Anomalie ST-T,160,Oui,1.4,Descendante,2,Défaut grave,Pas de maladie cardiaque,50,1025,54.43414634146342,246.0,1025,526
+58,Femme,Asymptomatique,150,283,Oui,Normal,162,Non,1.0,Descendante,0,Défaut réversible,Maladie cardiaque,51,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,140,241,Non,Anomalie ST-T,123,Oui,0.2,Plate,0,Défaut grave,Pas de maladie cardiaque,52,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,53,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,120,188,Non,Anomalie ST-T,139,Non,2.0,Plate,3,Défaut grave,Pas de maladie cardiaque,54,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,140,217,Non,Anomalie ST-T,111,Oui,5.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,55,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,140,217,Non,Anomalie ST-T,111,Oui,5.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,56,1025,54.43414634146342,246.0,1025,526
+56,Homme,Asymptomatique,120,193,Non,Normal,162,Non,1.9,Plate,0,Défaut grave,Maladie cardiaque,57,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine atypique,130,245,Non,Normal,180,Non,0.2,Plate,0,Défaut réversible,Maladie cardiaque,58,1025,54.43414634146342,246.0,1025,526
+67,Homme,Douleur non-angineuse,152,212,Non,Normal,150,Non,0.8,Plate,0,Défaut grave,Pas de maladie cardiaque,59,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,154,232,Non,Normal,164,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,60,1025,54.43414634146342,246.0,1025,526
+29,Homme,Angine atypique,130,204,Non,Normal,202,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,61,1025,54.43414634146342,246.0,1025,526
+66,Femme,Douleur non-angineuse,146,278,Non,Normal,152,Non,0.0,Plate,1,Défaut réversible,Maladie cardiaque,62,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,100,299,Non,Normal,125,Oui,0.9,Plate,2,Défaut réversible,Pas de maladie cardiaque,63,1025,54.43414634146342,246.0,1025,526
+59,Homme,Douleur non-angineuse,150,212,Oui,Anomalie ST-T,157,Non,1.6,Descendante,0,Défaut réversible,Maladie cardiaque,64,1025,54.43414634146342,246.0,1025,526
+29,Homme,Angine atypique,130,204,Non,Normal,202,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,65,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,170,288,Non,Normal,159,Non,0.2,Plate,0,Défaut grave,Pas de maladie cardiaque,66,1025,54.43414634146342,246.0,1025,526
+53,Homme,Douleur non-angineuse,130,197,Oui,Normal,152,Non,1.2,Ascendante,0,Défaut réversible,Maladie cardiaque,67,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine typique,136,315,Non,Anomalie ST-T,125,Oui,1.8,Plate,0,Défaut fixe,Pas de maladie cardiaque,68,1025,54.43414634146342,246.0,1025,526
+37,Femme,Douleur non-angineuse,120,215,Non,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,69,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,160,164,Non,Normal,145,Non,6.2,Ascendante,3,Défaut grave,Pas de maladie cardiaque,70,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,170,326,Non,Normal,140,Oui,3.4,Ascendante,0,Défaut grave,Pas de maladie cardiaque,71,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,140,207,Non,Normal,138,Oui,1.9,Descendante,1,Défaut grave,Pas de maladie cardiaque,72,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,125,249,Oui,Normal,144,Oui,1.2,Plate,1,Défaut réversible,Pas de maladie cardiaque,73,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,140,177,Non,Anomalie ST-T,162,Oui,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,74,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,130,256,Oui,Normal,150,Oui,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,75,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,138,257,Non,Normal,156,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,76,1025,54.43414634146342,246.0,1025,526
+48,Homme,Douleur non-angineuse,124,255,Oui,Anomalie ST-T,175,Non,0.0,Descendante,2,Défaut réversible,Maladie cardiaque,77,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,140,187,Non,Normal,144,Oui,4.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,78,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,134,201,Non,Anomalie ST-T,158,Non,0.8,Descendante,1,Défaut réversible,Maladie cardiaque,79,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,134,201,Non,Anomalie ST-T,158,Non,0.8,Descendante,1,Défaut réversible,Maladie cardiaque,80,1025,54.43414634146342,246.0,1025,526
+50,Homme,Douleur non-angineuse,140,233,Non,Anomalie ST-T,163,Non,0.6,Plate,1,Défaut grave,Pas de maladie cardiaque,81,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,118,149,Non,Normal,126,Non,0.8,Descendante,3,Défaut réversible,Pas de maladie cardiaque,82,1025,54.43414634146342,246.0,1025,526
+46,Homme,Douleur non-angineuse,150,231,Non,Anomalie ST-T,147,Non,3.6,Plate,0,Défaut réversible,Pas de maladie cardiaque,83,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,84,1025,54.43414634146342,246.0,1025,526
+37,Femme,Douleur non-angineuse,120,215,Non,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,85,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,120,220,Non,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,86,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,140,211,Oui,Normal,165,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,87,1025,54.43414634146342,246.0,1025,526
+59,Femme,Angine typique,174,249,Non,Anomalie ST-T,143,Oui,0.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,88,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,140,268,Non,Normal,160,Non,3.6,Ascendante,2,Défaut réversible,Pas de maladie cardiaque,89,1025,54.43414634146342,246.0,1025,526
+68,Homme,Angine typique,144,193,Oui,Anomalie ST-T,141,Non,3.4,Plate,2,Défaut grave,Pas de maladie cardiaque,90,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,108,267,Non,Normal,167,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,91,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,124,209,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,92,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,140,187,Non,Normal,144,Oui,4.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,93,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,120,169,Non,Anomalie ST-T,144,Oui,2.8,Ascendante,0,Défaut fixe,Pas de maladie cardiaque,94,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine atypique,128,208,Oui,Normal,140,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,95,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine typique,138,236,Non,Normal,152,Oui,0.2,Plate,0,Défaut réversible,Maladie cardiaque,96,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,128,303,Non,Normal,159,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,97,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,123,282,Non,Anomalie ST-T,95,Oui,2.0,Plate,2,Défaut grave,Pas de maladie cardiaque,98,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,110,248,Non,Normal,158,Non,0.6,Descendante,2,Défaut fixe,Pas de maladie cardiaque,99,1025,54.43414634146342,246.0,1025,526
+76,Femme,Douleur non-angineuse,140,197,Non,Hypertrophie ventriculaire,116,Non,1.1,Plate,0,Défaut réversible,Maladie cardiaque,100,1025,54.43414634146342,246.0,1025,526
+43,Femme,Douleur non-angineuse,122,213,Non,Anomalie ST-T,165,Non,0.2,Plate,0,Défaut réversible,Maladie cardiaque,101,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,150,126,Oui,Anomalie ST-T,173,Non,0.2,Descendante,1,Défaut grave,Maladie cardiaque,102,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine atypique,108,309,Non,Anomalie ST-T,156,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,103,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,138,257,Non,Normal,156,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,104,1025,54.43414634146342,246.0,1025,526
+52,Homme,Asymptomatique,118,186,Non,Normal,190,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,105,1025,54.43414634146342,246.0,1025,526
+47,Homme,Angine typique,110,275,Non,Normal,118,Oui,1.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,106,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,299,Non,Anomalie ST-T,173,Oui,1.6,Descendante,0,Défaut grave,Pas de maladie cardiaque,107,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine atypique,120,281,Non,Normal,103,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,108,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,152,223,Non,Anomalie ST-T,181,Non,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,109,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,206,Non,Normal,108,Oui,0.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,110,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,110,197,Non,Normal,177,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,111,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,142,226,Non,Normal,111,Oui,0.0,Descendante,0,Défaut grave,Maladie cardiaque,112,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,130,256,Oui,Normal,150,Oui,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,113,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,110,335,Non,Anomalie ST-T,143,Oui,3.0,Plate,1,Défaut grave,Pas de maladie cardiaque,114,1025,54.43414634146342,246.0,1025,526
+59,Homme,Douleur non-angineuse,126,218,Oui,Anomalie ST-T,134,Non,2.2,Plate,1,Défaut fixe,Pas de maladie cardiaque,115,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,145,307,Non,Normal,146,Oui,1.0,Plate,0,Défaut grave,Pas de maladie cardiaque,116,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,254,Non,Normal,147,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,117,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,120,177,Non,Normal,120,Oui,2.5,Plate,0,Défaut grave,Pas de maladie cardiaque,118,1025,54.43414634146342,246.0,1025,526
+29,Homme,Angine atypique,130,204,Non,Normal,202,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,119,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine atypique,120,295,Non,Anomalie ST-T,162,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,120,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine atypique,108,309,Non,Anomalie ST-T,156,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,121,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,120,169,Non,Anomalie ST-T,144,Oui,2.8,Ascendante,0,Défaut fixe,Pas de maladie cardiaque,122,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,145,282,Non,Normal,142,Oui,2.8,Plate,2,Défaut grave,Pas de maladie cardiaque,123,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,140,417,Oui,Normal,157,Non,0.8,Descendante,1,Défaut réversible,Maladie cardiaque,124,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,120,260,Non,Anomalie ST-T,140,Oui,3.6,Plate,1,Défaut grave,Pas de maladie cardiaque,125,1025,54.43414634146342,246.0,1025,526
+60,Femme,Asymptomatique,150,240,Non,Anomalie ST-T,171,Non,0.9,Descendante,0,Défaut réversible,Maladie cardiaque,126,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,120,302,Non,Normal,151,Non,0.4,Plate,0,Défaut réversible,Maladie cardiaque,127,1025,54.43414634146342,246.0,1025,526
+53,Homme,Douleur non-angineuse,130,197,Oui,Normal,152,Non,1.2,Ascendante,0,Défaut réversible,Maladie cardiaque,128,1025,54.43414634146342,246.0,1025,526
+52,Homme,Douleur non-angineuse,138,223,Non,Anomalie ST-T,169,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,129,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,140,192,Non,Anomalie ST-T,148,Non,0.4,Plate,0,Défaut fixe,Maladie cardiaque,130,1025,54.43414634146342,246.0,1025,526
+60,Femme,Asymptomatique,150,240,Non,Anomalie ST-T,171,Non,0.9,Descendante,0,Défaut réversible,Maladie cardiaque,131,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,130,256,Non,Normal,149,Non,0.5,Descendante,0,Défaut réversible,Maladie cardiaque,132,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,135,203,Non,Anomalie ST-T,132,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,133,1025,54.43414634146342,246.0,1025,526
+50,Homme,Douleur non-angineuse,129,196,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,134,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine atypique,108,309,Non,Anomalie ST-T,156,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,135,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,170,225,Oui,Normal,146,Oui,2.8,Plate,2,Défaut fixe,Pas de maladie cardiaque,136,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine atypique,132,342,Non,Anomalie ST-T,166,Non,1.2,Descendante,0,Défaut réversible,Maladie cardiaque,137,1025,54.43414634146342,246.0,1025,526
+64,Femme,Angine typique,180,325,Non,Anomalie ST-T,154,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,138,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,138,257,Non,Normal,156,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,139,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,110,235,Non,Anomalie ST-T,153,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,140,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,152,274,Non,Anomalie ST-T,88,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,141,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,124,197,Non,Anomalie ST-T,136,Oui,0.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,142,1025,54.43414634146342,246.0,1025,526
+61,Homme,Asymptomatique,134,234,Non,Anomalie ST-T,145,Non,2.6,Plate,2,Défaut réversible,Pas de maladie cardiaque,143,1025,54.43414634146342,246.0,1025,526
+34,Homme,Asymptomatique,118,182,Non,Normal,174,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,144,1025,54.43414634146342,246.0,1025,526
+47,Homme,Angine typique,112,204,Non,Anomalie ST-T,143,Non,0.1,Descendante,0,Défaut réversible,Maladie cardiaque,145,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,110,167,Non,Normal,114,Oui,2.0,Plate,0,Défaut grave,Pas de maladie cardiaque,146,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,120,295,Non,Normal,157,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,147,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine typique,110,172,Non,Normal,158,Non,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,148,1025,54.43414634146342,246.0,1025,526
+52,Homme,Asymptomatique,152,298,Oui,Anomalie ST-T,178,Non,1.2,Plate,0,Défaut grave,Maladie cardiaque,149,1025,54.43414634146342,246.0,1025,526
+39,Homme,Douleur non-angineuse,140,321,Non,Normal,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,150,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,114,318,Non,Hypertrophie ventriculaire,140,Non,4.4,Ascendante,3,Défaut fixe,Pas de maladie cardiaque,151,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine atypique,192,283,Non,Normal,195,Non,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,152,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,125,300,Non,Normal,171,Non,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,153,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,120,258,Non,Normal,147,Non,0.4,Plate,0,Défaut grave,Maladie cardiaque,154,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,330,Oui,Normal,132,Oui,1.8,Descendante,3,Défaut grave,Pas de maladie cardiaque,155,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine atypique,108,309,Non,Anomalie ST-T,156,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,156,1025,54.43414634146342,246.0,1025,526
+40,Homme,Asymptomatique,140,199,Non,Anomalie ST-T,178,Oui,1.4,Descendante,0,Défaut grave,Maladie cardiaque,157,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,120,258,Non,Normal,147,Non,0.4,Plate,0,Défaut grave,Maladie cardiaque,158,1025,54.43414634146342,246.0,1025,526
+67,Femme,Douleur non-angineuse,115,564,Non,Normal,160,Non,1.6,Plate,0,Défaut grave,Maladie cardiaque,159,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,120,157,Non,Anomalie ST-T,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,160,1025,54.43414634146342,246.0,1025,526
+77,Homme,Angine typique,125,304,Non,Normal,162,Oui,0.0,Descendante,3,Défaut réversible,Pas de maladie cardiaque,161,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,100,222,Non,Anomalie ST-T,143,Oui,1.2,Plate,0,Défaut réversible,Maladie cardiaque,162,1025,54.43414634146342,246.0,1025,526
+77,Homme,Angine typique,125,304,Non,Normal,162,Oui,0.0,Descendante,3,Défaut réversible,Pas de maladie cardiaque,163,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,124,274,Non,Normal,166,Non,0.5,Plate,0,Défaut grave,Pas de maladie cardiaque,164,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,125,249,Oui,Normal,144,Oui,1.2,Plate,1,Défaut réversible,Pas de maladie cardiaque,165,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,170,326,Non,Normal,140,Oui,3.4,Ascendante,0,Défaut grave,Pas de maladie cardiaque,166,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,132,184,Non,Normal,105,Oui,2.1,Plate,1,Défaut fixe,Pas de maladie cardiaque,167,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,120,354,Non,Anomalie ST-T,163,Oui,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,168,1025,54.43414634146342,246.0,1025,526
+43,Homme,Douleur non-angineuse,130,315,Non,Anomalie ST-T,162,Non,1.9,Descendante,1,Défaut réversible,Maladie cardiaque,169,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine atypique,112,160,Non,Anomalie ST-T,138,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,170,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,150,247,Non,Anomalie ST-T,171,Non,1.5,Descendante,0,Défaut réversible,Maladie cardiaque,171,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,130,283,Oui,Normal,103,Oui,1.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,172,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,120,240,Non,Anomalie ST-T,169,Non,0.0,Ascendante,0,Défaut réversible,Maladie cardiaque,173,1025,54.43414634146342,246.0,1025,526
+39,Femme,Douleur non-angineuse,94,199,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,174,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,239,Non,Anomalie ST-T,126,Oui,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,175,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine typique,200,288,Oui,Normal,133,Oui,4.0,Ascendante,2,Défaut grave,Pas de maladie cardiaque,176,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,130,283,Oui,Normal,103,Oui,1.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,177,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,120,246,Non,Normal,96,Oui,2.2,Ascendante,1,Défaut réversible,Pas de maladie cardiaque,178,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,110,197,Non,Normal,177,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,179,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine typique,134,409,Non,Normal,150,Oui,1.9,Plate,2,Défaut grave,Pas de maladie cardiaque,180,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,140,187,Non,Normal,144,Oui,4.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,181,1025,54.43414634146342,246.0,1025,526
+64,Homme,Asymptomatique,110,211,Non,Normal,144,Oui,1.8,Plate,0,Défaut réversible,Maladie cardiaque,182,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,140,293,Non,Normal,170,Non,1.2,Plate,2,Défaut grave,Pas de maladie cardiaque,183,1025,54.43414634146342,246.0,1025,526
+42,Homme,Douleur non-angineuse,130,180,Non,Anomalie ST-T,150,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,184,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine atypique,128,308,Non,Normal,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,185,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,165,289,Oui,Normal,124,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,186,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,110,167,Non,Normal,114,Oui,2.0,Plate,0,Défaut grave,Pas de maladie cardiaque,187,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,125,249,Oui,Normal,144,Oui,1.2,Plate,1,Défaut réversible,Pas de maladie cardiaque,188,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,254,Non,Normal,147,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,189,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,125,309,Non,Anomalie ST-T,131,Oui,1.8,Plate,0,Défaut grave,Pas de maladie cardiaque,190,1025,54.43414634146342,246.0,1025,526
+41,Homme,Douleur non-angineuse,112,250,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,191,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,130,221,Non,Normal,163,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,192,1025,54.43414634146342,246.0,1025,526
+67,Femme,Douleur non-angineuse,115,564,Non,Normal,160,Non,1.6,Plate,0,Défaut grave,Maladie cardiaque,193,1025,54.43414634146342,246.0,1025,526
+69,Homme,Asymptomatique,160,234,Oui,Normal,131,Non,0.1,Plate,1,Défaut réversible,Maladie cardiaque,194,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,160,286,Non,Normal,108,Oui,1.5,Plate,3,Défaut réversible,Pas de maladie cardiaque,195,1025,54.43414634146342,246.0,1025,526
+59,Homme,Douleur non-angineuse,150,212,Oui,Anomalie ST-T,157,Non,1.6,Descendante,0,Défaut réversible,Maladie cardiaque,196,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,100,234,Non,Anomalie ST-T,156,Non,0.1,Descendante,1,Défaut grave,Pas de maladie cardiaque,197,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,115,260,Non,Normal,185,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,198,1025,54.43414634146342,246.0,1025,526
+60,Femme,Douleur non-angineuse,102,318,Non,Anomalie ST-T,160,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,199,1025,54.43414634146342,246.0,1025,526
+50,Homme,Angine typique,144,200,Non,Normal,126,Oui,0.9,Plate,0,Défaut grave,Pas de maladie cardiaque,200,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,124,209,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,201,1025,54.43414634146342,246.0,1025,526
+34,Homme,Asymptomatique,118,182,Non,Normal,174,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,202,1025,54.43414634146342,246.0,1025,526
+52,Homme,Asymptomatique,152,298,Oui,Anomalie ST-T,178,Non,1.2,Plate,0,Défaut grave,Maladie cardiaque,203,1025,54.43414634146342,246.0,1025,526
+64,Homme,Asymptomatique,170,227,Non,Normal,155,Non,0.6,Plate,0,Défaut grave,Maladie cardiaque,204,1025,54.43414634146342,246.0,1025,526
+66,Femme,Douleur non-angineuse,146,278,Non,Normal,152,Non,0.0,Plate,1,Défaut réversible,Maladie cardiaque,205,1025,54.43414634146342,246.0,1025,526
+42,Homme,Asymptomatique,148,244,Non,Normal,178,Non,0.8,Descendante,2,Défaut réversible,Maladie cardiaque,206,1025,54.43414634146342,246.0,1025,526
+59,Homme,Douleur non-angineuse,126,218,Oui,Anomalie ST-T,134,Non,2.2,Plate,1,Défaut fixe,Pas de maladie cardiaque,207,1025,54.43414634146342,246.0,1025,526
+41,Homme,Douleur non-angineuse,112,250,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,208,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,209,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine atypique,120,281,Non,Normal,103,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,210,1025,54.43414634146342,246.0,1025,526
+42,Homme,Douleur non-angineuse,120,240,Oui,Anomalie ST-T,194,Non,0.8,Ascendante,0,Défaut grave,Maladie cardiaque,211,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,100,299,Non,Normal,125,Oui,0.9,Plate,2,Défaut réversible,Pas de maladie cardiaque,212,1025,54.43414634146342,246.0,1025,526
+50,Homme,Angine typique,150,243,Non,Normal,128,Non,2.6,Plate,0,Défaut grave,Pas de maladie cardiaque,213,1025,54.43414634146342,246.0,1025,526
+43,Homme,Douleur non-angineuse,130,315,Non,Anomalie ST-T,162,Non,1.9,Descendante,1,Défaut réversible,Maladie cardiaque,214,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine atypique,128,308,Non,Normal,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,215,1025,54.43414634146342,246.0,1025,526
+49,Homme,Angine atypique,130,266,Non,Anomalie ST-T,171,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,216,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,135,254,Non,Normal,127,Non,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,217,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,120,157,Non,Anomalie ST-T,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,218,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,140,311,Non,Anomalie ST-T,120,Oui,1.8,Plate,2,Défaut grave,Pas de maladie cardiaque,219,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,122,286,Non,Normal,116,Oui,3.2,Plate,2,Défaut réversible,Pas de maladie cardiaque,220,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine atypique,130,236,Non,Normal,174,Non,0.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,221,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,254,Non,Normal,147,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,222,1025,54.43414634146342,246.0,1025,526
+64,Homme,Asymptomatique,110,211,Non,Normal,144,Oui,1.8,Plate,0,Défaut réversible,Maladie cardiaque,223,1025,54.43414634146342,246.0,1025,526
+39,Femme,Douleur non-angineuse,94,199,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,224,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,261,Non,Normal,186,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,225,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,150,232,Non,Normal,165,Non,1.6,Descendante,0,Défaut grave,Maladie cardiaque,226,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,118,149,Non,Normal,126,Non,0.8,Descendante,3,Défaut réversible,Pas de maladie cardiaque,227,1025,54.43414634146342,246.0,1025,526
+44,Femme,Douleur non-angineuse,118,242,Non,Anomalie ST-T,149,Non,0.3,Plate,1,Défaut réversible,Maladie cardiaque,228,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,128,205,Oui,Anomalie ST-T,184,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,229,1025,54.43414634146342,246.0,1025,526
+66,Femme,Angine typique,178,228,Oui,Anomalie ST-T,165,Oui,1.0,Plate,2,Défaut grave,Pas de maladie cardiaque,230,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,125,300,Non,Normal,171,Non,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,231,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,120,236,Non,Anomalie ST-T,178,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,232,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,125,258,Non,Normal,141,Oui,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,233,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,126,306,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,234,1025,54.43414634146342,246.0,1025,526
+49,Femme,Angine typique,130,269,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,235,1025,54.43414634146342,246.0,1025,526
+64,Homme,Asymptomatique,170,227,Non,Normal,155,Non,0.6,Plate,0,Défaut grave,Maladie cardiaque,236,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,118,149,Non,Normal,126,Non,0.8,Descendante,3,Défaut réversible,Pas de maladie cardiaque,237,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,124,261,Non,Anomalie ST-T,141,Non,0.3,Descendante,0,Défaut grave,Pas de maladie cardiaque,238,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,117,230,Oui,Anomalie ST-T,160,Oui,1.4,Descendante,2,Défaut grave,Pas de maladie cardiaque,239,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,150,244,Non,Anomalie ST-T,154,Oui,1.4,Plate,0,Défaut réversible,Pas de maladie cardiaque,240,1025,54.43414634146342,246.0,1025,526
+54,Femme,Angine atypique,132,288,Oui,Normal,159,Oui,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,241,1025,54.43414634146342,246.0,1025,526
+67,Homme,Douleur non-angineuse,152,212,Non,Normal,150,Non,0.8,Plate,0,Défaut grave,Pas de maladie cardiaque,242,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,243,1025,54.43414634146342,246.0,1025,526
+60,Homme,Douleur non-angineuse,140,185,Non,Normal,155,Non,3.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,244,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,125,245,Oui,Normal,166,Non,2.4,Plate,0,Défaut réversible,Maladie cardiaque,245,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,130,219,Non,Normal,188,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,246,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine atypique,192,283,Non,Normal,195,Non,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,247,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,140,311,Non,Anomalie ST-T,120,Oui,1.8,Plate,2,Défaut grave,Pas de maladie cardiaque,248,1025,54.43414634146342,246.0,1025,526
+39,Femme,Douleur non-angineuse,138,220,Non,Anomalie ST-T,152,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,249,1025,54.43414634146342,246.0,1025,526
+42,Homme,Douleur non-angineuse,130,180,Non,Anomalie ST-T,150,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,250,1025,54.43414634146342,246.0,1025,526
+47,Homme,Angine typique,110,275,Non,Normal,118,Oui,1.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,251,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine atypique,112,160,Non,Anomalie ST-T,138,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,252,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,132,353,Non,Anomalie ST-T,132,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,253,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,165,289,Oui,Normal,124,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,254,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine typique,120,198,Non,Anomalie ST-T,130,Oui,1.6,Plate,0,Défaut grave,Pas de maladie cardiaque,255,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,140,394,Non,Normal,157,Non,1.2,Plate,0,Défaut réversible,Maladie cardiaque,256,1025,54.43414634146342,246.0,1025,526
+35,Femme,Angine typique,138,183,Non,Anomalie ST-T,182,Non,1.4,Descendante,0,Défaut réversible,Maladie cardiaque,257,1025,54.43414634146342,246.0,1025,526
+64,Femme,Angine typique,180,325,Non,Anomalie ST-T,154,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,258,1025,54.43414634146342,246.0,1025,526
+38,Homme,Asymptomatique,120,231,Non,Anomalie ST-T,182,Oui,3.8,Plate,0,Défaut grave,Pas de maladie cardiaque,259,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,120,302,Non,Normal,151,Non,0.4,Plate,0,Défaut réversible,Maladie cardiaque,260,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,120,226,Non,Anomalie ST-T,169,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,261,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,150,232,Non,Normal,165,Non,1.6,Descendante,0,Défaut grave,Maladie cardiaque,262,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,122,222,Non,Normal,186,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,263,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine atypique,132,342,Non,Anomalie ST-T,166,Non,1.2,Descendante,0,Défaut réversible,Maladie cardiaque,264,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,170,225,Oui,Normal,146,Oui,2.8,Plate,2,Défaut fixe,Pas de maladie cardiaque,265,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,104,208,Non,Normal,148,Oui,3.0,Plate,0,Défaut réversible,Maladie cardiaque,266,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,123,282,Non,Anomalie ST-T,95,Oui,2.0,Plate,2,Défaut grave,Pas de maladie cardiaque,267,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,237,Non,Anomalie ST-T,71,Non,1.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,268,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,132,224,Non,Normal,173,Non,3.2,Descendante,2,Défaut grave,Pas de maladie cardiaque,269,1025,54.43414634146342,246.0,1025,526
+71,Femme,Douleur non-angineuse,110,265,Oui,Normal,130,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,270,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,110,211,Non,Anomalie ST-T,161,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,271,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,120,263,Non,Anomalie ST-T,173,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,272,1025,54.43414634146342,246.0,1025,526
+39,Femme,Douleur non-angineuse,138,220,Non,Anomalie ST-T,152,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,273,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,206,Non,Normal,108,Oui,0.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,274,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,160,228,Non,Normal,138,Non,2.3,Descendante,0,Défaut fixe,Maladie cardiaque,275,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,130,283,Oui,Normal,103,Oui,1.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,276,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,132,207,Non,Anomalie ST-T,168,Oui,0.0,Descendante,0,Défaut grave,Maladie cardiaque,277,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,130,219,Non,Normal,188,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,278,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,160,289,Non,Normal,145,Oui,0.8,Plate,1,Défaut grave,Pas de maladie cardiaque,279,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,105,198,Non,Anomalie ST-T,168,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,280,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine atypique,130,234,Non,Normal,175,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,281,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine atypique,122,192,Non,Anomalie ST-T,174,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,282,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,130,204,Non,Normal,172,Non,1.4,Descendante,0,Défaut réversible,Maladie cardiaque,283,1025,54.43414634146342,246.0,1025,526
+64,Homme,Asymptomatique,110,211,Non,Normal,144,Oui,1.8,Plate,0,Défaut réversible,Maladie cardiaque,284,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,132,224,Non,Normal,173,Non,3.2,Descendante,2,Défaut grave,Pas de maladie cardiaque,285,1025,54.43414634146342,246.0,1025,526
+71,Femme,Douleur non-angineuse,110,265,Oui,Normal,130,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,286,1025,54.43414634146342,246.0,1025,526
+64,Femme,Douleur non-angineuse,140,313,Non,Anomalie ST-T,133,Non,0.2,Descendante,0,Défaut grave,Maladie cardiaque,287,1025,54.43414634146342,246.0,1025,526
+71,Femme,Angine atypique,160,302,Non,Anomalie ST-T,162,Non,0.4,Descendante,2,Défaut réversible,Maladie cardiaque,288,1025,54.43414634146342,246.0,1025,526
+58,Femme,Douleur non-angineuse,120,340,Non,Anomalie ST-T,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,289,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,152,223,Non,Anomalie ST-T,181,Non,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,290,1025,54.43414634146342,246.0,1025,526
+52,Homme,Douleur non-angineuse,138,223,Non,Anomalie ST-T,169,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,291,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,128,259,Non,Normal,130,Oui,3.0,Plate,2,Défaut grave,Pas de maladie cardiaque,292,1025,54.43414634146342,246.0,1025,526
+61,Homme,Douleur non-angineuse,150,243,Oui,Anomalie ST-T,137,Oui,1.0,Plate,0,Défaut réversible,Maladie cardiaque,293,1025,54.43414634146342,246.0,1025,526
+59,Homme,Douleur non-angineuse,150,212,Oui,Anomalie ST-T,157,Non,1.6,Descendante,0,Défaut réversible,Maladie cardiaque,294,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine typique,200,288,Oui,Normal,133,Oui,4.0,Ascendante,2,Défaut grave,Pas de maladie cardiaque,295,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,100,299,Non,Normal,125,Oui,0.9,Plate,2,Défaut réversible,Pas de maladie cardiaque,296,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,237,Non,Anomalie ST-T,71,Non,1.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,297,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,150,270,Non,Normal,111,Oui,0.8,Descendante,0,Défaut grave,Pas de maladie cardiaque,298,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine atypique,122,192,Non,Anomalie ST-T,174,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,299,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,120,325,Non,Anomalie ST-T,172,Non,0.2,Descendante,0,Défaut réversible,Maladie cardiaque,300,1025,54.43414634146342,246.0,1025,526
+46,Femme,Angine atypique,105,204,Non,Anomalie ST-T,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,301,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,94,227,Non,Anomalie ST-T,154,Oui,0.0,Descendante,1,Défaut grave,Maladie cardiaque,302,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine atypique,132,342,Non,Anomalie ST-T,166,Non,1.2,Descendante,0,Défaut réversible,Maladie cardiaque,303,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,145,282,Non,Normal,142,Oui,2.8,Plate,2,Défaut grave,Pas de maladie cardiaque,304,1025,54.43414634146342,246.0,1025,526
+52,Femme,Douleur non-angineuse,136,196,Non,Normal,169,Non,0.1,Plate,0,Défaut réversible,Maladie cardiaque,305,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine typique,120,267,Non,Anomalie ST-T,99,Oui,1.8,Plate,2,Défaut grave,Pas de maladie cardiaque,306,1025,54.43414634146342,246.0,1025,526
+44,Femme,Douleur non-angineuse,118,242,Non,Anomalie ST-T,149,Non,0.3,Plate,1,Défaut réversible,Maladie cardiaque,307,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,120,220,Non,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,308,1025,54.43414634146342,246.0,1025,526
+59,Homme,Douleur non-angineuse,126,218,Oui,Anomalie ST-T,134,Non,2.2,Plate,1,Défaut fixe,Pas de maladie cardiaque,309,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine atypique,140,294,Non,Normal,153,Non,1.3,Plate,0,Défaut réversible,Maladie cardiaque,310,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,120,260,Non,Anomalie ST-T,140,Oui,3.6,Plate,1,Défaut grave,Pas de maladie cardiaque,311,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,130,256,Oui,Normal,150,Oui,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,312,1025,54.43414634146342,246.0,1025,526
+70,Homme,Douleur non-angineuse,160,269,Non,Anomalie ST-T,112,Oui,2.9,Plate,1,Défaut grave,Pas de maladie cardiaque,313,1025,54.43414634146342,246.0,1025,526
+74,Femme,Angine atypique,120,269,Non,Normal,121,Oui,0.2,Descendante,1,Défaut réversible,Maladie cardiaque,314,1025,54.43414634146342,246.0,1025,526
+40,Homme,Asymptomatique,140,199,Non,Anomalie ST-T,178,Oui,1.4,Descendante,0,Défaut grave,Maladie cardiaque,315,1025,54.43414634146342,246.0,1025,526
+42,Homme,Asymptomatique,148,244,Non,Normal,178,Non,0.8,Descendante,2,Défaut réversible,Maladie cardiaque,316,1025,54.43414634146342,246.0,1025,526
+64,Femme,Douleur non-angineuse,140,313,Non,Anomalie ST-T,133,Non,0.2,Descendante,0,Défaut grave,Maladie cardiaque,317,1025,54.43414634146342,246.0,1025,526
+63,Femme,Douleur non-angineuse,135,252,Non,Normal,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,318,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,140,177,Non,Anomalie ST-T,162,Oui,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,319,1025,54.43414634146342,246.0,1025,526
+53,Femme,Douleur non-angineuse,128,216,Non,Normal,115,Non,0.0,Descendante,0,Normal,Maladie cardiaque,320,1025,54.43414634146342,246.0,1025,526
+53,Femme,Angine typique,130,264,Non,Normal,143,Non,0.4,Plate,0,Défaut réversible,Maladie cardiaque,321,1025,54.43414634146342,246.0,1025,526
+48,Femme,Douleur non-angineuse,130,275,Non,Anomalie ST-T,139,Non,0.2,Descendante,0,Défaut réversible,Maladie cardiaque,322,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,142,309,Non,Normal,147,Oui,0.0,Plate,3,Défaut grave,Pas de maladie cardiaque,323,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine atypique,160,246,Non,Anomalie ST-T,120,Oui,0.0,Plate,3,Défaut fixe,Pas de maladie cardiaque,324,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine atypique,130,245,Non,Normal,180,Non,0.2,Plate,0,Défaut réversible,Maladie cardiaque,325,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine atypique,140,294,Non,Normal,153,Non,1.3,Plate,0,Défaut réversible,Maladie cardiaque,326,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine atypique,192,283,Non,Normal,195,Non,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,327,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,150,276,Non,Normal,112,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,328,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,130,322,Non,Normal,109,Non,2.4,Plate,3,Défaut réversible,Pas de maladie cardiaque,329,1025,54.43414634146342,246.0,1025,526
+53,Femme,Douleur non-angineuse,128,216,Non,Normal,115,Non,0.0,Descendante,0,Normal,Maladie cardiaque,330,1025,54.43414634146342,246.0,1025,526
+37,Femme,Douleur non-angineuse,120,215,Non,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,331,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,108,269,Non,Anomalie ST-T,169,Oui,1.8,Plate,2,Défaut réversible,Pas de maladie cardiaque,332,1025,54.43414634146342,246.0,1025,526
+37,Homme,Douleur non-angineuse,130,250,Non,Anomalie ST-T,187,Non,3.5,Ascendante,0,Défaut réversible,Maladie cardiaque,333,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,110,214,Non,Anomalie ST-T,158,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,334,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,130,206,Non,Normal,132,Oui,2.4,Plate,2,Défaut grave,Pas de maladie cardiaque,335,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,150,270,Non,Normal,111,Oui,0.8,Descendante,0,Défaut grave,Pas de maladie cardiaque,336,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,150,126,Oui,Anomalie ST-T,173,Non,0.2,Descendante,1,Défaut grave,Maladie cardiaque,337,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,125,273,Non,Normal,152,Non,0.5,Ascendante,1,Défaut réversible,Maladie cardiaque,338,1025,54.43414634146342,246.0,1025,526
+56,Homme,Douleur non-angineuse,130,256,Oui,Normal,142,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,339,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,130,253,Non,Anomalie ST-T,144,Oui,1.4,Descendante,1,Défaut grave,Pas de maladie cardiaque,340,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,341,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,120,226,Non,Anomalie ST-T,169,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,342,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,155,269,Non,Anomalie ST-T,148,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,343,1025,54.43414634146342,246.0,1025,526
+52,Homme,Douleur non-angineuse,172,199,Oui,Anomalie ST-T,162,Non,0.5,Descendante,0,Défaut grave,Maladie cardiaque,344,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,120,157,Non,Anomalie ST-T,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,345,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine atypique,160,246,Non,Anomalie ST-T,120,Oui,0.0,Plate,3,Défaut fixe,Pas de maladie cardiaque,346,1025,54.43414634146342,246.0,1025,526
+50,Homme,Angine typique,150,243,Non,Normal,128,Non,2.6,Plate,0,Défaut grave,Pas de maladie cardiaque,347,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,108,267,Non,Normal,167,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,348,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,132,247,Oui,Normal,143,Oui,0.1,Plate,4,Défaut grave,Pas de maladie cardiaque,349,1025,54.43414634146342,246.0,1025,526
+62,Femme,Douleur non-angineuse,130,263,Non,Anomalie ST-T,97,Non,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,350,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,120,302,Non,Normal,151,Non,0.4,Plate,0,Défaut réversible,Maladie cardiaque,351,1025,54.43414634146342,246.0,1025,526
+50,Homme,Angine typique,144,200,Non,Normal,126,Oui,0.9,Plate,0,Défaut grave,Pas de maladie cardiaque,352,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,110,335,Non,Anomalie ST-T,143,Oui,3.0,Plate,1,Défaut grave,Pas de maladie cardiaque,353,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,110,201,Non,Anomalie ST-T,126,Oui,1.5,Plate,0,Défaut fixe,Maladie cardiaque,354,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,124,261,Non,Anomalie ST-T,141,Non,0.3,Descendante,0,Défaut grave,Pas de maladie cardiaque,355,1025,54.43414634146342,246.0,1025,526
+46,Femme,Angine typique,138,243,Non,Normal,152,Oui,0.0,Plate,0,Défaut réversible,Maladie cardiaque,356,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,164,176,Oui,Normal,90,Non,1.0,Plate,2,Défaut fixe,Pas de maladie cardiaque,357,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,160,286,Non,Normal,108,Oui,1.5,Plate,3,Défaut réversible,Pas de maladie cardiaque,358,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,134,204,Non,Anomalie ST-T,162,Non,0.8,Descendante,2,Défaut réversible,Pas de maladie cardiaque,359,1025,54.43414634146342,246.0,1025,526
+53,Femme,Douleur non-angineuse,128,216,Non,Normal,115,Non,0.0,Descendante,0,Normal,Maladie cardiaque,360,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,122,222,Non,Normal,186,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,361,1025,54.43414634146342,246.0,1025,526
+62,Homme,Douleur non-angineuse,130,231,Non,Anomalie ST-T,146,Non,1.8,Plate,3,Défaut grave,Maladie cardiaque,362,1025,54.43414634146342,246.0,1025,526
+43,Femme,Douleur non-angineuse,122,213,Non,Anomalie ST-T,165,Non,0.2,Plate,0,Défaut réversible,Maladie cardiaque,363,1025,54.43414634146342,246.0,1025,526
+53,Homme,Douleur non-angineuse,130,246,Oui,Normal,173,Non,0.0,Descendante,3,Défaut réversible,Maladie cardiaque,364,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine atypique,130,236,Non,Normal,174,Non,0.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,365,1025,54.43414634146342,246.0,1025,526
+53,Homme,Douleur non-angineuse,130,246,Oui,Normal,173,Non,0.0,Descendante,3,Défaut réversible,Maladie cardiaque,366,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,112,230,Non,Normal,165,Non,2.5,Plate,1,Défaut grave,Pas de maladie cardiaque,367,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine atypique,110,229,Non,Anomalie ST-T,168,Non,1.0,Ascendante,0,Défaut grave,Pas de maladie cardiaque,368,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,105,240,Non,Normal,154,Oui,0.6,Plate,0,Défaut grave,Maladie cardiaque,369,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,110,175,Non,Anomalie ST-T,123,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,370,1025,54.43414634146342,246.0,1025,526
+43,Femme,Angine typique,132,341,Oui,Normal,136,Oui,3.0,Plate,0,Défaut grave,Pas de maladie cardiaque,371,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,132,353,Non,Anomalie ST-T,132,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,372,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,110,214,Non,Anomalie ST-T,158,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,373,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,120,284,Non,Normal,160,Non,1.8,Plate,0,Défaut réversible,Pas de maladie cardiaque,374,1025,54.43414634146342,246.0,1025,526
+46,Femme,Douleur non-angineuse,142,177,Non,Normal,160,Oui,1.4,Ascendante,0,Défaut réversible,Maladie cardiaque,375,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,160,228,Non,Normal,138,Non,2.3,Descendante,0,Défaut fixe,Maladie cardiaque,376,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine atypique,140,221,Non,Anomalie ST-T,164,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,377,1025,54.43414634146342,246.0,1025,526
+64,Femme,Angine typique,130,303,Non,Anomalie ST-T,122,Non,2.0,Plate,2,Défaut réversible,Maladie cardiaque,378,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,237,Non,Anomalie ST-T,71,Non,1.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,379,1025,54.43414634146342,246.0,1025,526
+52,Homme,Asymptomatique,118,186,Non,Normal,190,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,380,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,146,218,Non,Anomalie ST-T,105,Non,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,381,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,132,224,Non,Normal,173,Non,3.2,Descendante,2,Défaut grave,Pas de maladie cardiaque,382,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,110,239,Non,Normal,142,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,383,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,150,270,Non,Normal,111,Oui,0.8,Descendante,0,Défaut grave,Pas de maladie cardiaque,384,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine typique,126,282,Non,Normal,156,Oui,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,385,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,110,175,Non,Anomalie ST-T,123,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,386,1025,54.43414634146342,246.0,1025,526
+42,Femme,Douleur non-angineuse,120,209,Non,Anomalie ST-T,173,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,387,1025,54.43414634146342,246.0,1025,526
+77,Homme,Angine typique,125,304,Non,Normal,162,Oui,0.0,Descendante,3,Défaut réversible,Pas de maladie cardiaque,388,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,120,246,Non,Normal,96,Oui,2.2,Ascendante,1,Défaut réversible,Pas de maladie cardiaque,389,1025,54.43414634146342,246.0,1025,526
+63,Homme,Asymptomatique,145,233,Oui,Normal,150,Non,2.3,Ascendante,0,Défaut fixe,Maladie cardiaque,390,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine atypique,136,319,Oui,Normal,152,Non,0.0,Descendante,2,Défaut réversible,Pas de maladie cardiaque,391,1025,54.43414634146342,246.0,1025,526
+45,Homme,Asymptomatique,110,264,Non,Anomalie ST-T,132,Non,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,392,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,110,175,Non,Anomalie ST-T,123,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,393,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,160,164,Non,Normal,145,Non,6.2,Ascendante,3,Défaut grave,Pas de maladie cardiaque,394,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,330,Oui,Normal,132,Oui,1.8,Descendante,3,Défaut grave,Pas de maladie cardiaque,395,1025,54.43414634146342,246.0,1025,526
+66,Femme,Douleur non-angineuse,146,278,Non,Normal,152,Non,0.0,Plate,1,Défaut réversible,Maladie cardiaque,396,1025,54.43414634146342,246.0,1025,526
+68,Homme,Douleur non-angineuse,180,274,Oui,Normal,150,Oui,1.6,Plate,0,Défaut grave,Pas de maladie cardiaque,397,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,110,167,Non,Normal,114,Oui,2.0,Plate,0,Défaut grave,Pas de maladie cardiaque,398,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,160,228,Non,Normal,138,Non,2.3,Descendante,0,Défaut fixe,Maladie cardiaque,399,1025,54.43414634146342,246.0,1025,526
+63,Homme,Asymptomatique,145,233,Oui,Normal,150,Non,2.3,Ascendante,0,Défaut fixe,Maladie cardiaque,400,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,120,188,Non,Anomalie ST-T,139,Non,2.0,Plate,3,Défaut grave,Pas de maladie cardiaque,401,1025,54.43414634146342,246.0,1025,526
+71,Femme,Angine typique,112,149,Non,Anomalie ST-T,125,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,402,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine atypique,156,245,Non,Normal,143,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,403,1025,54.43414634146342,246.0,1025,526
+46,Femme,Angine atypique,105,204,Non,Anomalie ST-T,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,404,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,140,207,Non,Normal,138,Oui,1.9,Descendante,1,Défaut grave,Pas de maladie cardiaque,405,1025,54.43414634146342,246.0,1025,526
+56,Homme,Douleur non-angineuse,130,256,Oui,Normal,142,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,406,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,140,211,Oui,Normal,165,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,407,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,100,234,Non,Anomalie ST-T,156,Non,0.1,Descendante,1,Défaut grave,Pas de maladie cardiaque,408,1025,54.43414634146342,246.0,1025,526
+46,Femme,Angine typique,138,243,Non,Normal,152,Oui,0.0,Plate,0,Défaut réversible,Maladie cardiaque,409,1025,54.43414634146342,246.0,1025,526
+46,Homme,Douleur non-angineuse,150,231,Non,Anomalie ST-T,147,Non,3.6,Plate,0,Défaut réversible,Pas de maladie cardiaque,410,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,105,198,Non,Anomalie ST-T,168,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,411,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,125,249,Oui,Normal,144,Oui,1.2,Plate,1,Défaut réversible,Pas de maladie cardiaque,412,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,150,276,Non,Normal,112,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,413,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,130,322,Non,Normal,109,Non,2.4,Plate,3,Défaut réversible,Pas de maladie cardiaque,414,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,170,288,Non,Normal,159,Non,0.2,Plate,0,Défaut grave,Pas de maladie cardiaque,415,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,130,204,Non,Normal,172,Non,1.4,Descendante,0,Défaut réversible,Maladie cardiaque,416,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,125,273,Non,Normal,152,Non,0.5,Ascendante,1,Défaut réversible,Maladie cardiaque,417,1025,54.43414634146342,246.0,1025,526
+52,Homme,Douleur non-angineuse,138,223,Non,Anomalie ST-T,169,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,418,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,124,209,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,419,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,160,360,Non,Normal,151,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,420,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,128,303,Non,Normal,159,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,421,1025,54.43414634146342,246.0,1025,526
+42,Femme,Angine typique,102,265,Non,Normal,122,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,422,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,120,354,Non,Anomalie ST-T,163,Oui,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,423,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine atypique,136,319,Oui,Normal,152,Non,0.0,Descendante,2,Défaut réversible,Pas de maladie cardiaque,424,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,142,309,Non,Normal,147,Oui,0.0,Plate,3,Défaut grave,Pas de maladie cardiaque,425,1025,54.43414634146342,246.0,1025,526
+51,Femme,Angine typique,130,305,Non,Anomalie ST-T,142,Oui,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,426,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,160,201,Non,Anomalie ST-T,163,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,427,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,150,168,Non,Anomalie ST-T,174,Non,1.6,Descendante,0,Défaut réversible,Maladie cardiaque,428,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,132,247,Oui,Normal,143,Oui,0.1,Plate,4,Défaut grave,Pas de maladie cardiaque,429,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,108,243,Non,Anomalie ST-T,152,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,430,1025,54.43414634146342,246.0,1025,526
+67,Homme,Douleur non-angineuse,152,212,Non,Normal,150,Non,0.8,Plate,0,Défaut grave,Pas de maladie cardiaque,431,1025,54.43414634146342,246.0,1025,526
+65,Femme,Angine typique,150,225,Non,Normal,114,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,432,1025,54.43414634146342,246.0,1025,526
+60,Femme,Douleur non-angineuse,102,318,Non,Anomalie ST-T,160,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,433,1025,54.43414634146342,246.0,1025,526
+37,Homme,Douleur non-angineuse,130,250,Non,Anomalie ST-T,187,Non,3.5,Ascendante,0,Défaut réversible,Maladie cardiaque,434,1025,54.43414634146342,246.0,1025,526
+41,Femme,Douleur non-angineuse,112,268,Non,Normal,172,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,435,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,120,354,Non,Anomalie ST-T,163,Oui,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,436,1025,54.43414634146342,246.0,1025,526
+59,Femme,Angine typique,174,249,Non,Anomalie ST-T,143,Oui,0.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,437,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,229,Non,Normal,129,Oui,2.6,Plate,2,Défaut grave,Pas de maladie cardiaque,438,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,130,253,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,439,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,120,284,Non,Normal,160,Non,1.8,Plate,0,Défaut réversible,Pas de maladie cardiaque,440,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,150,244,Non,Anomalie ST-T,154,Oui,1.4,Plate,0,Défaut réversible,Pas de maladie cardiaque,441,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,140,293,Non,Normal,170,Non,1.2,Plate,2,Défaut grave,Pas de maladie cardiaque,442,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,152,274,Non,Anomalie ST-T,88,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,443,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,150,168,Non,Anomalie ST-T,174,Non,1.6,Descendante,0,Défaut réversible,Maladie cardiaque,444,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,130,253,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,445,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,128,205,Oui,Anomalie ST-T,184,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,446,1025,54.43414634146342,246.0,1025,526
+53,Homme,Douleur non-angineuse,130,246,Oui,Normal,173,Non,0.0,Descendante,3,Défaut réversible,Maladie cardiaque,447,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,160,289,Non,Normal,145,Oui,0.8,Plate,1,Défaut grave,Pas de maladie cardiaque,448,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,120,295,Non,Normal,157,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,449,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,112,230,Non,Anomalie ST-T,160,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,450,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,150,407,Non,Normal,154,Non,4.0,Plate,3,Défaut grave,Pas de maladie cardiaque,451,1025,54.43414634146342,246.0,1025,526
+49,Femme,Angine atypique,134,271,Non,Anomalie ST-T,162,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,452,1025,54.43414634146342,246.0,1025,526
+66,Femme,Angine typique,178,228,Oui,Anomalie ST-T,165,Oui,1.0,Plate,2,Défaut grave,Pas de maladie cardiaque,453,1025,54.43414634146342,246.0,1025,526
+49,Femme,Angine atypique,134,271,Non,Anomalie ST-T,162,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,454,1025,54.43414634146342,246.0,1025,526
+65,Femme,Angine typique,150,225,Non,Normal,114,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,455,1025,54.43414634146342,246.0,1025,526
+69,Homme,Asymptomatique,160,234,Oui,Normal,131,Non,0.1,Plate,1,Défaut réversible,Maladie cardiaque,456,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,108,243,Non,Anomalie ST-T,152,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,457,1025,54.43414634146342,246.0,1025,526
+39,Femme,Douleur non-angineuse,138,220,Non,Anomalie ST-T,152,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,458,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,150,247,Non,Anomalie ST-T,171,Non,1.5,Descendante,0,Défaut réversible,Maladie cardiaque,459,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,261,Non,Normal,186,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,460,1025,54.43414634146342,246.0,1025,526
+69,Homme,Douleur non-angineuse,140,254,Non,Normal,146,Non,2.0,Plate,3,Défaut grave,Pas de maladie cardiaque,461,1025,54.43414634146342,246.0,1025,526
+48,Homme,Douleur non-angineuse,124,255,Oui,Anomalie ST-T,175,Non,0.0,Descendante,2,Défaut réversible,Maladie cardiaque,462,1025,54.43414634146342,246.0,1025,526
+52,Homme,Asymptomatique,118,186,Non,Normal,190,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,463,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,110,211,Non,Anomalie ST-T,161,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,464,1025,54.43414634146342,246.0,1025,526
+67,Femme,Douleur non-angineuse,115,564,Non,Normal,160,Non,1.6,Plate,0,Défaut grave,Maladie cardiaque,465,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,466,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,130,219,Non,Normal,188,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,467,1025,54.43414634146342,246.0,1025,526
+47,Homme,Angine typique,110,275,Non,Normal,118,Oui,1.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,468,1025,54.43414634146342,246.0,1025,526
+61,Homme,Douleur non-angineuse,150,243,Oui,Anomalie ST-T,137,Oui,1.0,Plate,0,Défaut réversible,Maladie cardiaque,469,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,160,286,Non,Normal,108,Oui,1.5,Plate,3,Défaut réversible,Pas de maladie cardiaque,470,1025,54.43414634146342,246.0,1025,526
+60,Femme,Asymptomatique,150,240,Non,Anomalie ST-T,171,Non,0.9,Descendante,0,Défaut réversible,Maladie cardiaque,471,1025,54.43414634146342,246.0,1025,526
+64,Femme,Douleur non-angineuse,140,313,Non,Anomalie ST-T,133,Non,0.2,Descendante,0,Défaut grave,Maladie cardiaque,472,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,130,197,Non,Anomalie ST-T,131,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,473,1025,54.43414634146342,246.0,1025,526
+41,Homme,Douleur non-angineuse,130,214,Non,Normal,168,Non,2.0,Plate,0,Défaut réversible,Maladie cardiaque,474,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine atypique,110,229,Non,Anomalie ST-T,168,Non,1.0,Ascendante,0,Défaut grave,Pas de maladie cardiaque,475,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,150,126,Oui,Anomalie ST-T,173,Non,0.2,Descendante,1,Défaut grave,Maladie cardiaque,476,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,165,289,Oui,Normal,124,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,477,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,128,229,Non,Normal,150,Non,0.4,Plate,1,Défaut grave,Pas de maladie cardiaque,478,1025,54.43414634146342,246.0,1025,526
+39,Homme,Douleur non-angineuse,140,321,Non,Normal,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,479,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,128,216,Non,Normal,131,Oui,2.2,Plate,3,Défaut grave,Pas de maladie cardiaque,480,1025,54.43414634146342,246.0,1025,526
+51,Femme,Angine typique,130,305,Non,Anomalie ST-T,142,Oui,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,481,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,150,407,Non,Normal,154,Non,4.0,Plate,3,Défaut grave,Pas de maladie cardiaque,482,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,298,Non,Anomalie ST-T,122,Oui,4.2,Plate,3,Défaut grave,Pas de maladie cardiaque,483,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine atypique,122,192,Non,Anomalie ST-T,174,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,484,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,110,248,Non,Normal,158,Non,0.6,Descendante,2,Défaut fixe,Pas de maladie cardiaque,485,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine atypique,120,281,Non,Normal,103,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,486,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine typique,110,172,Non,Normal,158,Non,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,487,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,135,254,Non,Normal,127,Non,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,488,1025,54.43414634146342,246.0,1025,526
+54,Femme,Angine atypique,132,288,Oui,Normal,159,Oui,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,489,1025,54.43414634146342,246.0,1025,526
+61,Homme,Douleur non-angineuse,150,243,Oui,Anomalie ST-T,137,Oui,1.0,Plate,0,Défaut réversible,Maladie cardiaque,490,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,128,303,Non,Normal,159,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,491,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,150,168,Non,Anomalie ST-T,174,Non,1.6,Descendante,0,Défaut réversible,Maladie cardiaque,492,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,125,309,Non,Anomalie ST-T,131,Oui,1.8,Plate,0,Défaut grave,Pas de maladie cardiaque,493,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,132,353,Non,Anomalie ST-T,132,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,494,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,125,245,Oui,Normal,166,Non,2.4,Plate,0,Défaut réversible,Maladie cardiaque,495,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,135,234,Non,Anomalie ST-T,161,Non,0.5,Plate,0,Défaut grave,Maladie cardiaque,496,1025,54.43414634146342,246.0,1025,526
+68,Homme,Douleur non-angineuse,180,274,Oui,Normal,150,Oui,1.6,Plate,0,Défaut grave,Pas de maladie cardiaque,497,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,154,232,Non,Normal,164,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,498,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,140,239,Non,Anomalie ST-T,160,Non,1.2,Descendante,0,Défaut réversible,Maladie cardiaque,499,1025,54.43414634146342,246.0,1025,526
+46,Femme,Douleur non-angineuse,142,177,Non,Normal,160,Oui,1.4,Ascendante,0,Défaut réversible,Maladie cardiaque,500,1025,54.43414634146342,246.0,1025,526
+71,Femme,Angine typique,112,149,Non,Anomalie ST-T,125,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,501,1025,54.43414634146342,246.0,1025,526
+35,Femme,Angine typique,138,183,Non,Anomalie ST-T,182,Non,1.4,Descendante,0,Défaut réversible,Maladie cardiaque,502,1025,54.43414634146342,246.0,1025,526
+46,Femme,Douleur non-angineuse,142,177,Non,Normal,160,Oui,1.4,Ascendante,0,Défaut réversible,Maladie cardiaque,503,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine atypique,130,234,Non,Normal,175,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,504,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,108,243,Non,Anomalie ST-T,152,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,505,1025,54.43414634146342,246.0,1025,526
+44,Femme,Douleur non-angineuse,118,242,Non,Anomalie ST-T,149,Non,0.3,Plate,1,Défaut réversible,Maladie cardiaque,506,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,120,260,Non,Anomalie ST-T,140,Oui,3.6,Plate,1,Défaut grave,Pas de maladie cardiaque,507,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,130,204,Non,Normal,172,Non,1.4,Descendante,0,Défaut réversible,Maladie cardiaque,508,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine typique,200,288,Oui,Normal,133,Oui,4.0,Ascendante,2,Défaut grave,Pas de maladie cardiaque,509,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,180,327,Non,Hypertrophie ventriculaire,117,Oui,3.4,Plate,0,Défaut réversible,Pas de maladie cardiaque,510,1025,54.43414634146342,246.0,1025,526
+54,Femme,Angine atypique,132,288,Oui,Normal,159,Oui,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,511,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,120,177,Non,Normal,120,Oui,2.5,Plate,0,Défaut grave,Pas de maladie cardiaque,512,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,112,290,Non,Normal,153,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,513,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,206,Non,Normal,108,Oui,0.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,514,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,120,220,Non,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,515,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,120,188,Non,Anomalie ST-T,139,Non,2.0,Plate,3,Défaut grave,Pas de maladie cardiaque,516,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,130,206,Non,Normal,132,Oui,2.4,Plate,2,Défaut grave,Pas de maladie cardiaque,517,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,105,198,Non,Anomalie ST-T,168,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,518,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,120,188,Non,Anomalie ST-T,139,Non,2.0,Plate,3,Défaut grave,Pas de maladie cardiaque,519,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,148,203,Non,Anomalie ST-T,161,Non,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,520,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,140,177,Non,Anomalie ST-T,162,Oui,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,521,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,125,220,Non,Anomalie ST-T,144,Non,0.4,Plate,4,Défaut grave,Maladie cardiaque,522,1025,54.43414634146342,246.0,1025,526
+67,Femme,Douleur non-angineuse,152,277,Non,Anomalie ST-T,172,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,523,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,148,203,Non,Anomalie ST-T,161,Non,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,524,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,112,230,Non,Normal,165,Non,2.5,Plate,1,Défaut grave,Pas de maladie cardiaque,525,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,130,256,Non,Normal,149,Non,0.5,Descendante,0,Défaut réversible,Maladie cardiaque,526,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,160,164,Non,Normal,145,Non,6.2,Ascendante,3,Défaut grave,Pas de maladie cardiaque,527,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,124,209,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,528,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,178,270,Non,Normal,145,Non,4.2,Ascendante,0,Défaut grave,Maladie cardiaque,529,1025,54.43414634146342,246.0,1025,526
+69,Homme,Asymptomatique,160,234,Oui,Normal,131,Non,0.1,Plate,1,Défaut réversible,Maladie cardiaque,530,1025,54.43414634146342,246.0,1025,526
+60,Femme,Angine typique,150,258,Non,Normal,157,Non,2.6,Plate,2,Défaut grave,Pas de maladie cardiaque,531,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,155,269,Non,Anomalie ST-T,148,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,532,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,124,197,Non,Anomalie ST-T,136,Oui,0.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,533,1025,54.43414634146342,246.0,1025,526
+53,Femme,Angine typique,138,234,Non,Normal,160,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,534,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,108,267,Non,Normal,167,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,535,1025,54.43414634146342,246.0,1025,526
+76,Femme,Douleur non-angineuse,140,197,Non,Hypertrophie ventriculaire,116,Non,1.1,Plate,0,Défaut réversible,Maladie cardiaque,536,1025,54.43414634146342,246.0,1025,526
+50,Femme,Douleur non-angineuse,120,219,Non,Anomalie ST-T,158,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,537,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,120,325,Non,Anomalie ST-T,172,Non,0.2,Descendante,0,Défaut réversible,Maladie cardiaque,538,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,120,249,Non,Normal,144,Non,0.8,Descendante,0,Défaut grave,Pas de maladie cardiaque,539,1025,54.43414634146342,246.0,1025,526
+64,Homme,Asymptomatique,170,227,Non,Normal,155,Non,0.6,Plate,0,Défaut grave,Maladie cardiaque,540,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,128,259,Non,Normal,130,Oui,3.0,Plate,2,Défaut grave,Pas de maladie cardiaque,541,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,140,235,Non,Normal,180,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,542,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,140,394,Non,Normal,157,Non,1.2,Plate,0,Défaut réversible,Maladie cardiaque,543,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,134,204,Non,Anomalie ST-T,162,Non,0.8,Descendante,2,Défaut réversible,Pas de maladie cardiaque,544,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,125,273,Non,Normal,152,Non,0.5,Ascendante,1,Défaut réversible,Maladie cardiaque,545,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine atypique,110,229,Non,Anomalie ST-T,168,Non,1.0,Ascendante,0,Défaut grave,Pas de maladie cardiaque,546,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,130,322,Non,Normal,109,Non,2.4,Plate,3,Défaut réversible,Pas de maladie cardiaque,547,1025,54.43414634146342,246.0,1025,526
+67,Femme,Angine typique,106,223,Non,Anomalie ST-T,142,Non,0.3,Descendante,2,Défaut réversible,Maladie cardiaque,548,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,120,295,Non,Normal,157,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,549,1025,54.43414634146342,246.0,1025,526
+68,Homme,Douleur non-angineuse,118,277,Non,Anomalie ST-T,151,Non,1.0,Descendante,1,Défaut grave,Maladie cardiaque,550,1025,54.43414634146342,246.0,1025,526
+69,Homme,Douleur non-angineuse,140,254,Non,Normal,146,Non,2.0,Plate,3,Défaut grave,Pas de maladie cardiaque,551,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,122,286,Non,Normal,116,Oui,3.2,Plate,2,Défaut réversible,Pas de maladie cardiaque,552,1025,54.43414634146342,246.0,1025,526
+43,Femme,Angine typique,132,341,Oui,Normal,136,Oui,3.0,Plate,0,Défaut grave,Pas de maladie cardiaque,553,1025,54.43414634146342,246.0,1025,526
+53,Homme,Douleur non-angineuse,130,197,Oui,Normal,152,Non,1.2,Ascendante,0,Défaut réversible,Maladie cardiaque,554,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,100,234,Non,Anomalie ST-T,156,Non,0.1,Descendante,1,Défaut grave,Pas de maladie cardiaque,555,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,125,254,Oui,Anomalie ST-T,163,Non,0.2,Plate,2,Défaut grave,Pas de maladie cardiaque,556,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,140,177,Non,Anomalie ST-T,162,Oui,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,557,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,122,222,Non,Normal,186,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,558,1025,54.43414634146342,246.0,1025,526
+39,Femme,Douleur non-angineuse,94,199,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,559,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,237,Non,Anomalie ST-T,71,Non,1.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,560,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,130,197,Non,Anomalie ST-T,131,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,561,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,155,269,Non,Anomalie ST-T,148,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,562,1025,54.43414634146342,246.0,1025,526
+42,Femme,Douleur non-angineuse,120,209,Non,Anomalie ST-T,173,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,563,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,112,290,Non,Normal,153,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,564,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,132,184,Non,Normal,105,Oui,2.1,Plate,1,Défaut fixe,Pas de maladie cardiaque,565,1025,54.43414634146342,246.0,1025,526
+53,Femme,Angine typique,138,234,Non,Normal,160,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,566,1025,54.43414634146342,246.0,1025,526
+50,Femme,Angine typique,110,254,Non,Normal,159,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,567,1025,54.43414634146342,246.0,1025,526
+41,Homme,Douleur non-angineuse,130,214,Non,Normal,168,Non,2.0,Plate,0,Défaut réversible,Maladie cardiaque,568,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,160,201,Non,Anomalie ST-T,163,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,569,1025,54.43414634146342,246.0,1025,526
+42,Homme,Douleur non-angineuse,120,240,Oui,Anomalie ST-T,194,Non,0.8,Ascendante,0,Défaut grave,Maladie cardiaque,570,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,135,304,Oui,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,571,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,145,282,Non,Normal,142,Oui,2.8,Plate,2,Défaut grave,Pas de maladie cardiaque,572,1025,54.43414634146342,246.0,1025,526
+34,Homme,Asymptomatique,118,182,Non,Normal,174,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,573,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,112,290,Non,Normal,153,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,574,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,125,258,Non,Normal,141,Oui,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,575,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,150,247,Non,Anomalie ST-T,171,Non,1.5,Descendante,0,Défaut réversible,Maladie cardiaque,576,1025,54.43414634146342,246.0,1025,526
+52,Homme,Asymptomatique,152,298,Oui,Anomalie ST-T,178,Non,1.2,Plate,0,Défaut grave,Maladie cardiaque,577,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,130,322,Non,Normal,109,Non,2.4,Plate,3,Défaut réversible,Pas de maladie cardiaque,578,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,140,394,Non,Normal,157,Non,1.2,Plate,0,Défaut réversible,Maladie cardiaque,579,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,146,218,Non,Anomalie ST-T,105,Non,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,580,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine atypique,101,197,Oui,Anomalie ST-T,156,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,581,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,140,235,Non,Normal,180,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,582,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine atypique,130,262,Non,Anomalie ST-T,155,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,583,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,120,177,Non,Normal,120,Oui,2.5,Plate,0,Défaut grave,Pas de maladie cardiaque,584,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,132,353,Non,Anomalie ST-T,132,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,585,1025,54.43414634146342,246.0,1025,526
+40,Homme,Asymptomatique,140,199,Non,Anomalie ST-T,178,Oui,1.4,Descendante,0,Défaut grave,Maladie cardiaque,586,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,125,309,Non,Anomalie ST-T,131,Oui,1.8,Plate,0,Défaut grave,Pas de maladie cardiaque,587,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,164,176,Oui,Normal,90,Non,1.0,Plate,2,Défaut fixe,Pas de maladie cardiaque,588,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,145,307,Non,Normal,146,Oui,1.0,Plate,0,Défaut grave,Pas de maladie cardiaque,589,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,122,286,Non,Normal,116,Oui,3.2,Plate,2,Défaut réversible,Pas de maladie cardiaque,590,1025,54.43414634146342,246.0,1025,526
+74,Femme,Angine atypique,120,269,Non,Normal,121,Oui,0.2,Descendante,1,Défaut réversible,Maladie cardiaque,591,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,108,269,Non,Anomalie ST-T,169,Oui,1.8,Plate,2,Défaut réversible,Pas de maladie cardiaque,592,1025,54.43414634146342,246.0,1025,526
+70,Homme,Douleur non-angineuse,160,269,Non,Anomalie ST-T,112,Oui,2.9,Plate,1,Défaut grave,Pas de maladie cardiaque,593,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,108,269,Non,Anomalie ST-T,169,Oui,1.8,Plate,2,Défaut réversible,Pas de maladie cardiaque,594,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,145,212,Non,Normal,132,Non,2.0,Plate,2,Défaut fixe,Pas de maladie cardiaque,595,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,148,203,Non,Anomalie ST-T,161,Non,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,596,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine atypique,140,221,Non,Anomalie ST-T,164,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,597,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,598,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,120,284,Non,Normal,160,Non,1.8,Plate,0,Défaut réversible,Pas de maladie cardiaque,599,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine atypique,140,195,Non,Anomalie ST-T,179,Non,0.0,Descendante,2,Défaut réversible,Maladie cardiaque,600,1025,54.43414634146342,246.0,1025,526
+62,Femme,Douleur non-angineuse,130,263,Non,Anomalie ST-T,97,Non,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,601,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,140,311,Non,Anomalie ST-T,120,Oui,1.8,Plate,2,Défaut grave,Pas de maladie cardiaque,602,1025,54.43414634146342,246.0,1025,526
+58,Femme,Douleur non-angineuse,120,340,Non,Anomalie ST-T,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,603,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine atypique,140,195,Non,Anomalie ST-T,179,Non,0.0,Descendante,2,Défaut réversible,Maladie cardiaque,604,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,130,253,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,605,1025,54.43414634146342,246.0,1025,526
+71,Femme,Douleur non-angineuse,110,265,Oui,Normal,130,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,606,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,112,212,Non,Normal,132,Oui,0.1,Descendante,1,Défaut réversible,Pas de maladie cardiaque,607,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine typique,136,315,Non,Anomalie ST-T,125,Oui,1.8,Plate,0,Défaut fixe,Pas de maladie cardiaque,608,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,145,212,Non,Normal,132,Non,2.0,Plate,2,Défaut fixe,Pas de maladie cardiaque,609,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,180,327,Non,Hypertrophie ventriculaire,117,Oui,3.4,Plate,0,Défaut réversible,Pas de maladie cardiaque,610,1025,54.43414634146342,246.0,1025,526
+43,Femme,Angine typique,132,341,Oui,Normal,136,Oui,3.0,Plate,0,Défaut grave,Pas de maladie cardiaque,611,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,128,205,Non,Hypertrophie ventriculaire,130,Oui,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,612,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,170,225,Oui,Normal,146,Oui,2.8,Plate,2,Défaut fixe,Pas de maladie cardiaque,613,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,140,217,Non,Anomalie ST-T,111,Oui,5.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,614,1025,54.43414634146342,246.0,1025,526
+51,Femme,Angine typique,130,305,Non,Anomalie ST-T,142,Oui,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,615,1025,54.43414634146342,246.0,1025,526
+50,Femme,Douleur non-angineuse,120,219,Non,Anomalie ST-T,158,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,616,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,115,303,Non,Anomalie ST-T,181,Non,1.2,Plate,0,Défaut réversible,Maladie cardiaque,617,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,126,306,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,618,1025,54.43414634146342,246.0,1025,526
+49,Homme,Angine atypique,130,266,Non,Anomalie ST-T,171,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,619,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,110,248,Non,Normal,158,Non,0.6,Descendante,2,Défaut fixe,Pas de maladie cardiaque,620,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,152,274,Non,Anomalie ST-T,88,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,621,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,130,256,Oui,Normal,150,Oui,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,622,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,138,294,Oui,Anomalie ST-T,106,Non,1.9,Plate,3,Défaut réversible,Pas de maladie cardiaque,623,1025,54.43414634146342,246.0,1025,526
+61,Homme,Asymptomatique,134,234,Non,Anomalie ST-T,145,Non,2.6,Plate,2,Défaut réversible,Pas de maladie cardiaque,624,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,178,270,Non,Normal,145,Non,4.2,Ascendante,0,Défaut grave,Maladie cardiaque,625,1025,54.43414634146342,246.0,1025,526
+69,Homme,Douleur non-angineuse,140,254,Non,Normal,146,Non,2.0,Plate,3,Défaut grave,Pas de maladie cardiaque,626,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,132,224,Non,Normal,173,Non,3.2,Descendante,2,Défaut grave,Pas de maladie cardiaque,627,1025,54.43414634146342,246.0,1025,526
+38,Homme,Asymptomatique,120,231,Non,Anomalie ST-T,182,Oui,3.8,Plate,0,Défaut grave,Pas de maladie cardiaque,628,1025,54.43414634146342,246.0,1025,526
+69,Femme,Asymptomatique,140,239,Non,Anomalie ST-T,151,Non,1.8,Descendante,2,Défaut réversible,Maladie cardiaque,629,1025,54.43414634146342,246.0,1025,526
+65,Homme,Asymptomatique,138,282,Oui,Normal,174,Non,1.4,Plate,1,Défaut réversible,Pas de maladie cardiaque,630,1025,54.43414634146342,246.0,1025,526
+45,Homme,Asymptomatique,110,264,Non,Anomalie ST-T,132,Non,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,631,1025,54.43414634146342,246.0,1025,526
+49,Homme,Angine atypique,130,266,Non,Anomalie ST-T,171,Non,0.6,Descendante,0,Défaut réversible,Maladie cardiaque,632,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine atypique,130,234,Non,Normal,175,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,633,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,138,166,Non,Normal,125,Oui,3.6,Plate,1,Défaut réversible,Pas de maladie cardiaque,634,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,125,212,Non,Anomalie ST-T,168,Non,1.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,635,1025,54.43414634146342,246.0,1025,526
+53,Femme,Angine typique,130,264,Non,Normal,143,Non,0.4,Plate,0,Défaut réversible,Maladie cardiaque,636,1025,54.43414634146342,246.0,1025,526
+59,Femme,Angine typique,174,249,Non,Anomalie ST-T,143,Oui,0.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,637,1025,54.43414634146342,246.0,1025,526
+58,Femme,Douleur non-angineuse,120,340,Non,Anomalie ST-T,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,638,1025,54.43414634146342,246.0,1025,526
+65,Homme,Asymptomatique,138,282,Oui,Normal,174,Non,1.4,Plate,1,Défaut réversible,Pas de maladie cardiaque,639,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,130,197,Non,Anomalie ST-T,131,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,640,1025,54.43414634146342,246.0,1025,526
+46,Femme,Angine typique,138,243,Non,Normal,152,Oui,0.0,Plate,0,Défaut réversible,Maladie cardiaque,641,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine typique,134,409,Non,Normal,150,Oui,1.9,Plate,2,Défaut grave,Pas de maladie cardiaque,642,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,128,263,Non,Anomalie ST-T,105,Oui,0.2,Plate,1,Défaut grave,Maladie cardiaque,643,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,120,177,Non,Anomalie ST-T,140,Non,0.4,Descendante,0,Défaut grave,Maladie cardiaque,644,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,120,226,Non,Anomalie ST-T,169,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,645,1025,54.43414634146342,246.0,1025,526
+50,Homme,Angine typique,150,243,Non,Normal,128,Non,2.6,Plate,0,Défaut grave,Pas de maladie cardiaque,646,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,108,243,Non,Anomalie ST-T,152,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,647,1025,54.43414634146342,246.0,1025,526
+64,Femme,Angine typique,130,303,Non,Anomalie ST-T,122,Non,2.0,Plate,2,Défaut réversible,Maladie cardiaque,648,1025,54.43414634146342,246.0,1025,526
+71,Femme,Angine typique,112,149,Non,Anomalie ST-T,125,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,649,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine atypique,130,234,Non,Normal,175,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,650,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine typique,120,267,Non,Anomalie ST-T,99,Oui,1.8,Plate,2,Défaut grave,Pas de maladie cardiaque,651,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,120,157,Non,Anomalie ST-T,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,652,1025,54.43414634146342,246.0,1025,526
+66,Femme,Asymptomatique,150,226,Non,Anomalie ST-T,114,Non,2.6,Ascendante,0,Défaut réversible,Maladie cardiaque,653,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,130,283,Oui,Normal,103,Oui,1.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,654,1025,54.43414634146342,246.0,1025,526
+41,Femme,Angine atypique,126,306,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,655,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,110,235,Non,Anomalie ST-T,153,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,656,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine atypique,130,236,Non,Normal,174,Non,0.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,657,1025,54.43414634146342,246.0,1025,526
+39,Femme,Douleur non-angineuse,138,220,Non,Anomalie ST-T,152,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,658,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,125,309,Non,Anomalie ST-T,131,Oui,1.8,Plate,0,Défaut grave,Pas de maladie cardiaque,659,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,138,271,Non,Normal,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,660,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,138,166,Non,Normal,125,Oui,3.6,Plate,1,Défaut réversible,Pas de maladie cardiaque,661,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,114,318,Non,Hypertrophie ventriculaire,140,Non,4.4,Ascendante,3,Défaut fixe,Pas de maladie cardiaque,662,1025,54.43414634146342,246.0,1025,526
+47,Homme,Angine typique,112,204,Non,Anomalie ST-T,143,Non,0.1,Descendante,0,Défaut réversible,Maladie cardiaque,663,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,100,248,Non,Normal,122,Non,1.0,Plate,0,Défaut réversible,Maladie cardiaque,664,1025,54.43414634146342,246.0,1025,526
+66,Femme,Asymptomatique,150,226,Non,Anomalie ST-T,114,Non,2.6,Ascendante,0,Défaut réversible,Maladie cardiaque,665,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,140,417,Oui,Normal,157,Non,0.8,Descendante,1,Défaut réversible,Maladie cardiaque,666,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine atypique,122,192,Non,Anomalie ST-T,174,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,667,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,124,261,Non,Anomalie ST-T,141,Non,0.3,Descendante,0,Défaut grave,Pas de maladie cardiaque,668,1025,54.43414634146342,246.0,1025,526
+29,Homme,Angine atypique,130,204,Non,Normal,202,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,669,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine atypique,160,246,Non,Anomalie ST-T,120,Oui,0.0,Plate,3,Défaut fixe,Pas de maladie cardiaque,670,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,130,330,Non,Normal,169,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,671,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,125,212,Non,Anomalie ST-T,168,Non,1.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,672,1025,54.43414634146342,246.0,1025,526
+68,Homme,Douleur non-angineuse,118,277,Non,Anomalie ST-T,151,Non,1.0,Descendante,1,Défaut grave,Maladie cardiaque,673,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,120,258,Non,Normal,147,Non,0.4,Plate,0,Défaut grave,Maladie cardiaque,674,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,330,Oui,Normal,132,Oui,1.8,Descendante,3,Défaut grave,Pas de maladie cardiaque,675,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,100,234,Non,Anomalie ST-T,156,Non,0.1,Descendante,1,Défaut grave,Pas de maladie cardiaque,676,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,130,253,Non,Anomalie ST-T,144,Oui,1.4,Descendante,1,Défaut grave,Pas de maladie cardiaque,677,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,254,Non,Normal,147,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,678,1025,54.43414634146342,246.0,1025,526
+41,Femme,Douleur non-angineuse,112,268,Non,Normal,172,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,679,1025,54.43414634146342,246.0,1025,526
+68,Homme,Douleur non-angineuse,180,274,Oui,Normal,150,Oui,1.6,Plate,0,Défaut grave,Pas de maladie cardiaque,680,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine atypique,120,295,Non,Anomalie ST-T,162,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,681,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,170,326,Non,Normal,140,Oui,3.4,Ascendante,0,Défaut grave,Pas de maladie cardiaque,682,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,164,176,Oui,Normal,90,Non,1.0,Plate,2,Défaut fixe,Pas de maladie cardiaque,683,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,120,177,Non,Normal,120,Oui,2.5,Plate,0,Défaut grave,Pas de maladie cardiaque,684,1025,54.43414634146342,246.0,1025,526
+60,Homme,Douleur non-angineuse,140,185,Non,Normal,155,Non,3.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,685,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,150,407,Non,Normal,154,Non,4.0,Plate,3,Défaut grave,Pas de maladie cardiaque,686,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,128,204,Oui,Anomalie ST-T,156,Oui,1.0,Plate,0,Normal,Pas de maladie cardiaque,687,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,125,300,Non,Normal,171,Non,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,688,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine typique,200,288,Oui,Normal,133,Oui,4.0,Ascendante,2,Défaut grave,Pas de maladie cardiaque,689,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,135,304,Oui,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,690,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,105,240,Non,Normal,154,Oui,0.6,Plate,0,Défaut grave,Maladie cardiaque,691,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine atypique,135,250,Non,Normal,161,Non,1.4,Plate,0,Défaut réversible,Maladie cardiaque,692,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,140,203,Oui,Normal,155,Oui,3.1,Ascendante,0,Défaut grave,Pas de maladie cardiaque,693,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine atypique,140,195,Non,Anomalie ST-T,179,Non,0.0,Descendante,2,Défaut réversible,Maladie cardiaque,694,1025,54.43414634146342,246.0,1025,526
+39,Homme,Angine typique,118,219,Non,Anomalie ST-T,140,Non,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,695,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine typique,126,282,Non,Normal,156,Oui,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,696,1025,54.43414634146342,246.0,1025,526
+50,Femme,Douleur non-angineuse,120,219,Non,Anomalie ST-T,158,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,697,1025,54.43414634146342,246.0,1025,526
+67,Homme,Douleur non-angineuse,152,212,Non,Normal,150,Non,0.8,Plate,0,Défaut grave,Pas de maladie cardiaque,698,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,112,212,Non,Normal,132,Oui,0.1,Descendante,1,Défaut réversible,Pas de maladie cardiaque,699,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine typique,126,282,Non,Normal,156,Oui,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,700,1025,54.43414634146342,246.0,1025,526
+41,Homme,Douleur non-angineuse,130,214,Non,Normal,168,Non,2.0,Plate,0,Défaut réversible,Maladie cardiaque,701,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine typique,120,198,Non,Anomalie ST-T,130,Oui,1.6,Plate,0,Défaut grave,Pas de maladie cardiaque,702,1025,54.43414634146342,246.0,1025,526
+71,Femme,Angine atypique,160,302,Non,Anomalie ST-T,162,Non,0.4,Descendante,2,Défaut réversible,Maladie cardiaque,703,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,110,201,Non,Anomalie ST-T,126,Oui,1.5,Plate,0,Défaut fixe,Maladie cardiaque,704,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,94,227,Non,Anomalie ST-T,154,Oui,0.0,Descendante,1,Défaut grave,Maladie cardiaque,705,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,128,216,Non,Normal,131,Oui,2.2,Plate,3,Défaut grave,Pas de maladie cardiaque,706,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,128,229,Non,Normal,150,Non,0.4,Plate,1,Défaut grave,Pas de maladie cardiaque,707,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine atypique,140,294,Non,Normal,153,Non,1.3,Plate,0,Défaut réversible,Maladie cardiaque,708,1025,54.43414634146342,246.0,1025,526
+60,Femme,Douleur non-angineuse,120,178,Oui,Anomalie ST-T,96,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,709,1025,54.43414634146342,246.0,1025,526
+45,Homme,Asymptomatique,110,264,Non,Anomalie ST-T,132,Non,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,710,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,130,221,Non,Normal,163,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,711,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine typique,120,198,Non,Anomalie ST-T,130,Oui,1.6,Plate,0,Défaut grave,Pas de maladie cardiaque,712,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine atypique,112,160,Non,Anomalie ST-T,138,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,713,1025,54.43414634146342,246.0,1025,526
+66,Femme,Asymptomatique,150,226,Non,Anomalie ST-T,114,Non,2.6,Ascendante,0,Défaut réversible,Maladie cardiaque,714,1025,54.43414634146342,246.0,1025,526
+51,Homme,Asymptomatique,125,213,Non,Normal,125,Oui,1.4,Descendante,1,Défaut réversible,Maladie cardiaque,715,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine atypique,156,245,Non,Normal,143,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,716,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,128,205,Non,Hypertrophie ventriculaire,130,Oui,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,717,1025,54.43414634146342,246.0,1025,526
+56,Homme,Douleur non-angineuse,130,256,Oui,Normal,142,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,718,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine atypique,135,250,Non,Normal,161,Non,1.4,Plate,0,Défaut réversible,Maladie cardiaque,719,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,108,233,Oui,Anomalie ST-T,147,Non,0.1,Descendante,3,Défaut grave,Maladie cardiaque,720,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,140,335,Non,Anomalie ST-T,158,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,721,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,115,260,Non,Normal,185,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,722,1025,54.43414634146342,246.0,1025,526
+67,Femme,Douleur non-angineuse,152,277,Non,Anomalie ST-T,172,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,723,1025,54.43414634146342,246.0,1025,526
+68,Femme,Douleur non-angineuse,120,211,Non,Normal,115,Non,1.5,Plate,0,Défaut réversible,Maladie cardiaque,724,1025,54.43414634146342,246.0,1025,526
+74,Femme,Angine atypique,120,269,Non,Normal,121,Oui,0.2,Descendante,1,Défaut réversible,Maladie cardiaque,725,1025,54.43414634146342,246.0,1025,526
+60,Femme,Angine typique,150,258,Non,Normal,157,Non,2.6,Plate,2,Défaut grave,Pas de maladie cardiaque,726,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,124,274,Non,Normal,166,Non,0.5,Plate,0,Défaut grave,Pas de maladie cardiaque,727,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,130,221,Non,Normal,163,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,728,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,140,311,Non,Anomalie ST-T,120,Oui,1.8,Plate,2,Défaut grave,Pas de maladie cardiaque,729,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine atypique,135,250,Non,Normal,161,Non,1.4,Plate,0,Défaut réversible,Maladie cardiaque,730,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,120,220,Non,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,731,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,112,230,Non,Anomalie ST-T,160,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,732,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,94,227,Non,Anomalie ST-T,154,Oui,0.0,Descendante,1,Défaut grave,Maladie cardiaque,733,1025,54.43414634146342,246.0,1025,526
+44,Femme,Douleur non-angineuse,108,141,Non,Anomalie ST-T,175,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,734,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,128,204,Oui,Anomalie ST-T,156,Oui,1.0,Plate,0,Normal,Pas de maladie cardiaque,735,1025,54.43414634146342,246.0,1025,526
+50,Homme,Douleur non-angineuse,129,196,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,736,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,110,239,Non,Normal,142,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,737,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,229,Non,Normal,129,Oui,2.6,Plate,2,Défaut grave,Pas de maladie cardiaque,738,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,125,300,Non,Normal,171,Non,0.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,739,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,128,255,Non,Anomalie ST-T,161,Oui,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,740,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,140,235,Non,Normal,180,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,741,1025,54.43414634146342,246.0,1025,526
+41,Femme,Douleur non-angineuse,112,268,Non,Normal,172,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,742,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,130,330,Oui,Normal,132,Oui,1.8,Descendante,3,Défaut grave,Pas de maladie cardiaque,743,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,125,220,Non,Anomalie ST-T,144,Non,0.4,Plate,4,Défaut grave,Maladie cardiaque,744,1025,54.43414634146342,246.0,1025,526
+60,Femme,Douleur non-angineuse,102,318,Non,Anomalie ST-T,160,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,745,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,100,222,Non,Anomalie ST-T,143,Oui,1.2,Plate,0,Défaut réversible,Maladie cardiaque,746,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,140,335,Non,Anomalie ST-T,158,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,747,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,117,230,Oui,Anomalie ST-T,160,Oui,1.4,Descendante,2,Défaut grave,Pas de maladie cardiaque,748,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,120,226,Non,Anomalie ST-T,169,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,749,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,125,220,Non,Anomalie ST-T,144,Non,0.4,Plate,4,Défaut grave,Maladie cardiaque,750,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine atypique,130,262,Non,Anomalie ST-T,155,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,751,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,160,360,Non,Normal,151,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,752,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine atypique,130,245,Non,Normal,180,Non,0.2,Plate,0,Défaut réversible,Maladie cardiaque,753,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,120,177,Non,Anomalie ST-T,140,Non,0.4,Descendante,0,Défaut grave,Maladie cardiaque,754,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,130,256,Non,Normal,149,Non,0.5,Descendante,0,Défaut réversible,Maladie cardiaque,755,1025,54.43414634146342,246.0,1025,526
+48,Homme,Douleur non-angineuse,124,255,Oui,Anomalie ST-T,175,Non,0.0,Descendante,2,Défaut réversible,Maladie cardiaque,756,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,120,246,Non,Normal,96,Oui,2.2,Ascendante,1,Défaut réversible,Pas de maladie cardiaque,757,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,160,228,Non,Normal,138,Non,2.3,Descendante,0,Défaut fixe,Maladie cardiaque,758,1025,54.43414634146342,246.0,1025,526
+46,Femme,Angine atypique,105,204,Non,Anomalie ST-T,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,759,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,130,330,Non,Normal,169,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,760,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,150,276,Non,Normal,112,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,761,1025,54.43414634146342,246.0,1025,526
+49,Femme,Angine typique,130,269,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,762,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,130,221,Non,Normal,163,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,763,1025,54.43414634146342,246.0,1025,526
+58,Femme,Asymptomatique,150,283,Oui,Normal,162,Non,1.0,Descendante,0,Défaut réversible,Maladie cardiaque,764,1025,54.43414634146342,246.0,1025,526
+63,Homme,Angine typique,140,187,Non,Normal,144,Oui,4.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,765,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,110,335,Non,Anomalie ST-T,143,Oui,3.0,Plate,1,Défaut grave,Pas de maladie cardiaque,766,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,110,335,Non,Anomalie ST-T,143,Oui,3.0,Plate,1,Défaut grave,Pas de maladie cardiaque,767,1025,54.43414634146342,246.0,1025,526
+68,Homme,Angine typique,144,193,Oui,Anomalie ST-T,141,Non,3.4,Plate,2,Défaut grave,Pas de maladie cardiaque,768,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine atypique,101,197,Oui,Anomalie ST-T,156,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,769,1025,54.43414634146342,246.0,1025,526
+71,Femme,Douleur non-angineuse,110,265,Oui,Normal,130,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,770,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,135,203,Non,Anomalie ST-T,132,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,771,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine typique,138,236,Non,Normal,152,Oui,0.2,Plate,0,Défaut réversible,Maladie cardiaque,772,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,150,244,Non,Anomalie ST-T,154,Oui,1.4,Plate,0,Défaut réversible,Pas de maladie cardiaque,773,1025,54.43414634146342,246.0,1025,526
+65,Femme,Angine typique,150,225,Non,Normal,114,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,774,1025,54.43414634146342,246.0,1025,526
+48,Femme,Douleur non-angineuse,130,275,Non,Anomalie ST-T,139,Non,0.2,Descendante,0,Défaut réversible,Maladie cardiaque,775,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,100,222,Non,Anomalie ST-T,143,Oui,1.2,Plate,0,Défaut réversible,Maladie cardiaque,776,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,145,307,Non,Normal,146,Oui,1.0,Plate,0,Défaut grave,Pas de maladie cardiaque,777,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,123,282,Non,Anomalie ST-T,95,Oui,2.0,Plate,2,Défaut grave,Pas de maladie cardiaque,778,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,134,204,Non,Anomalie ST-T,162,Non,0.8,Descendante,2,Défaut réversible,Pas de maladie cardiaque,779,1025,54.43414634146342,246.0,1025,526
+34,Femme,Angine atypique,118,210,Non,Anomalie ST-T,192,Non,0.7,Descendante,0,Défaut réversible,Maladie cardiaque,780,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,120,169,Non,Anomalie ST-T,144,Oui,2.8,Ascendante,0,Défaut fixe,Pas de maladie cardiaque,781,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,146,218,Non,Anomalie ST-T,105,Non,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,782,1025,54.43414634146342,246.0,1025,526
+64,Femme,Angine typique,130,303,Non,Anomalie ST-T,122,Non,2.0,Plate,2,Défaut réversible,Maladie cardiaque,783,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,120,240,Non,Anomalie ST-T,169,Non,0.0,Ascendante,0,Défaut réversible,Maladie cardiaque,784,1025,54.43414634146342,246.0,1025,526
+54,Homme,Douleur non-angineuse,150,232,Non,Normal,165,Non,1.6,Descendante,0,Défaut grave,Maladie cardiaque,785,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,160,289,Non,Normal,145,Oui,0.8,Plate,1,Défaut grave,Pas de maladie cardiaque,786,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,125,254,Oui,Anomalie ST-T,163,Non,0.2,Plate,2,Défaut grave,Pas de maladie cardiaque,787,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,298,Non,Anomalie ST-T,122,Oui,4.2,Plate,3,Défaut grave,Pas de maladie cardiaque,788,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,138,294,Oui,Anomalie ST-T,106,Non,1.9,Plate,3,Défaut réversible,Pas de maladie cardiaque,789,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine atypique,120,281,Non,Normal,103,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,790,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,239,Non,Anomalie ST-T,126,Oui,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,791,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,239,Non,Anomalie ST-T,126,Oui,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,792,1025,54.43414634146342,246.0,1025,526
+68,Homme,Angine typique,144,193,Oui,Anomalie ST-T,141,Non,3.4,Plate,2,Défaut grave,Pas de maladie cardiaque,793,1025,54.43414634146342,246.0,1025,526
+60,Femme,Douleur non-angineuse,120,178,Oui,Anomalie ST-T,96,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,794,1025,54.43414634146342,246.0,1025,526
+61,Homme,Asymptomatique,134,234,Non,Anomalie ST-T,145,Non,2.6,Plate,2,Défaut réversible,Pas de maladie cardiaque,795,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine atypique,128,208,Oui,Normal,140,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,796,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,135,203,Non,Anomalie ST-T,132,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,797,1025,54.43414634146342,246.0,1025,526
+65,Femme,Angine typique,150,225,Non,Normal,114,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,798,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,170,288,Non,Normal,159,Non,0.2,Plate,0,Défaut grave,Pas de maladie cardiaque,799,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,115,303,Non,Anomalie ST-T,181,Non,1.2,Plate,0,Défaut réversible,Maladie cardiaque,800,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,229,Non,Normal,129,Oui,2.6,Plate,2,Défaut grave,Pas de maladie cardiaque,801,1025,54.43414634146342,246.0,1025,526
+63,Homme,Asymptomatique,145,233,Oui,Normal,150,Non,2.3,Ascendante,0,Défaut fixe,Maladie cardiaque,802,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,124,197,Non,Anomalie ST-T,136,Oui,0.0,Plate,0,Défaut réversible,Pas de maladie cardiaque,803,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,112,230,Non,Anomalie ST-T,160,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,804,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,130,197,Non,Anomalie ST-T,131,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,805,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,142,226,Non,Normal,111,Oui,0.0,Descendante,0,Défaut grave,Maladie cardiaque,806,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,150,276,Non,Normal,112,Oui,0.6,Plate,1,Défaut fixe,Pas de maladie cardiaque,807,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,130,233,Non,Anomalie ST-T,179,Oui,0.4,Descendante,0,Défaut réversible,Maladie cardiaque,808,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,94,227,Non,Anomalie ST-T,154,Oui,0.0,Descendante,1,Défaut grave,Maladie cardiaque,809,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,110,214,Non,Anomalie ST-T,158,Non,1.6,Plate,0,Défaut réversible,Maladie cardiaque,810,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,110,167,Non,Normal,114,Oui,2.0,Plate,0,Défaut grave,Pas de maladie cardiaque,811,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,124,261,Non,Anomalie ST-T,141,Non,0.3,Descendante,0,Défaut grave,Pas de maladie cardiaque,812,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,140,268,Non,Normal,160,Non,3.6,Ascendante,2,Défaut réversible,Pas de maladie cardiaque,813,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,140,203,Oui,Normal,155,Oui,3.1,Ascendante,0,Défaut grave,Pas de maladie cardiaque,814,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine atypique,128,208,Oui,Normal,140,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,815,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,105,240,Non,Normal,154,Oui,0.6,Plate,0,Défaut grave,Maladie cardiaque,816,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine atypique,156,245,Non,Normal,143,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,817,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,115,260,Non,Normal,185,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,818,1025,54.43414634146342,246.0,1025,526
+42,Homme,Asymptomatique,148,244,Non,Normal,178,Non,0.8,Descendante,2,Défaut réversible,Maladie cardiaque,819,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,170,225,Oui,Normal,146,Oui,2.8,Plate,2,Défaut fixe,Pas de maladie cardiaque,820,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,140,207,Non,Normal,138,Oui,1.9,Descendante,1,Défaut grave,Pas de maladie cardiaque,821,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,140,268,Non,Normal,160,Non,3.6,Ascendante,2,Défaut réversible,Pas de maladie cardiaque,822,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,130,253,Non,Anomalie ST-T,144,Oui,1.4,Descendante,1,Défaut grave,Pas de maladie cardiaque,823,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,140,239,Non,Anomalie ST-T,160,Non,1.2,Descendante,0,Défaut réversible,Maladie cardiaque,824,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,138,166,Non,Normal,125,Oui,3.6,Plate,1,Défaut réversible,Pas de maladie cardiaque,825,1025,54.43414634146342,246.0,1025,526
+63,Femme,Douleur non-angineuse,135,252,Non,Normal,172,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,826,1025,54.43414634146342,246.0,1025,526
+42,Homme,Douleur non-angineuse,130,180,Non,Anomalie ST-T,150,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,827,1025,54.43414634146342,246.0,1025,526
+57,Homme,Douleur non-angineuse,128,229,Non,Normal,150,Non,0.4,Plate,1,Défaut grave,Pas de maladie cardiaque,828,1025,54.43414634146342,246.0,1025,526
+44,Homme,Douleur non-angineuse,130,233,Non,Anomalie ST-T,179,Oui,0.4,Descendante,0,Défaut réversible,Maladie cardiaque,829,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,124,266,Non,Normal,109,Oui,2.2,Plate,1,Défaut grave,Pas de maladie cardiaque,830,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,100,222,Non,Anomalie ST-T,143,Oui,1.2,Plate,0,Défaut réversible,Maladie cardiaque,831,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,125,220,Non,Anomalie ST-T,144,Non,0.4,Plate,4,Défaut grave,Maladie cardiaque,832,1025,54.43414634146342,246.0,1025,526
+68,Homme,Douleur non-angineuse,118,277,Non,Anomalie ST-T,151,Non,1.0,Descendante,1,Défaut grave,Maladie cardiaque,833,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine typique,140,217,Non,Anomalie ST-T,111,Oui,5.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,834,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine typique,136,315,Non,Anomalie ST-T,125,Oui,1.8,Plate,0,Défaut fixe,Pas de maladie cardiaque,835,1025,54.43414634146342,246.0,1025,526
+49,Homme,Douleur non-angineuse,118,149,Non,Normal,126,Non,0.8,Descendante,3,Défaut réversible,Pas de maladie cardiaque,836,1025,54.43414634146342,246.0,1025,526
+53,Femme,Angine typique,138,234,Non,Normal,160,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,837,1025,54.43414634146342,246.0,1025,526
+52,Homme,Douleur non-angineuse,172,199,Oui,Anomalie ST-T,162,Non,0.5,Descendante,0,Défaut grave,Maladie cardiaque,838,1025,54.43414634146342,246.0,1025,526
+51,Homme,Asymptomatique,125,213,Non,Normal,125,Oui,1.4,Descendante,1,Défaut réversible,Maladie cardiaque,839,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,261,Non,Normal,186,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,840,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,145,174,Non,Anomalie ST-T,125,Oui,2.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,841,1025,54.43414634146342,246.0,1025,526
+35,Femme,Angine typique,138,183,Non,Anomalie ST-T,182,Non,1.4,Descendante,0,Défaut réversible,Maladie cardiaque,842,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,112,230,Non,Normal,165,Non,2.5,Plate,1,Défaut grave,Pas de maladie cardiaque,843,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,160,273,Non,Normal,125,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,844,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,140,293,Non,Normal,170,Non,1.2,Plate,2,Défaut grave,Pas de maladie cardiaque,845,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine typique,132,184,Non,Normal,105,Oui,2.1,Plate,1,Défaut fixe,Pas de maladie cardiaque,846,1025,54.43414634146342,246.0,1025,526
+35,Femme,Angine typique,138,183,Non,Anomalie ST-T,182,Non,1.4,Descendante,0,Défaut réversible,Maladie cardiaque,847,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,138,166,Non,Normal,125,Oui,3.6,Plate,1,Défaut réversible,Pas de maladie cardiaque,848,1025,54.43414634146342,246.0,1025,526
+58,Femme,Asymptomatique,150,283,Oui,Normal,162,Non,1.0,Descendante,0,Défaut réversible,Maladie cardiaque,849,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,128,255,Non,Anomalie ST-T,161,Oui,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,850,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine atypique,120,284,Non,Normal,160,Non,1.8,Plate,0,Défaut réversible,Pas de maladie cardiaque,851,1025,54.43414634146342,246.0,1025,526
+37,Homme,Douleur non-angineuse,130,250,Non,Anomalie ST-T,187,Non,3.5,Ascendante,0,Défaut réversible,Maladie cardiaque,852,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,128,255,Non,Anomalie ST-T,161,Oui,0.0,Descendante,1,Défaut grave,Pas de maladie cardiaque,853,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,120,229,Non,Normal,129,Oui,2.6,Plate,2,Défaut grave,Pas de maladie cardiaque,854,1025,54.43414634146342,246.0,1025,526
+65,Homme,Asymptomatique,138,282,Oui,Normal,174,Non,1.4,Plate,1,Défaut réversible,Pas de maladie cardiaque,855,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine atypique,101,197,Oui,Anomalie ST-T,156,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,856,1025,54.43414634146342,246.0,1025,526
+68,Femme,Douleur non-angineuse,120,211,Non,Normal,115,Non,1.5,Plate,0,Défaut réversible,Maladie cardiaque,857,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,115,303,Non,Anomalie ST-T,181,Non,1.2,Plate,0,Défaut réversible,Maladie cardiaque,858,1025,54.43414634146342,246.0,1025,526
+68,Femme,Douleur non-angineuse,120,211,Non,Normal,115,Non,1.5,Plate,0,Défaut réversible,Maladie cardiaque,859,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,299,Non,Anomalie ST-T,173,Oui,1.6,Descendante,0,Défaut grave,Pas de maladie cardiaque,860,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,112,230,Non,Anomalie ST-T,160,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,861,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,140,335,Non,Anomalie ST-T,158,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,862,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,170,288,Non,Normal,159,Non,0.2,Plate,0,Défaut grave,Pas de maladie cardiaque,863,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,125,212,Non,Anomalie ST-T,168,Non,1.0,Descendante,2,Défaut grave,Pas de maladie cardiaque,864,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,160,273,Non,Normal,125,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,865,1025,54.43414634146342,246.0,1025,526
+60,Femme,Asymptomatique,150,240,Non,Anomalie ST-T,171,Non,0.9,Descendante,0,Défaut réversible,Maladie cardiaque,866,1025,54.43414634146342,246.0,1025,526
+41,Homme,Douleur non-angineuse,112,250,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,867,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine atypique,110,235,Non,Anomalie ST-T,153,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,868,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,120,240,Non,Anomalie ST-T,169,Non,0.0,Ascendante,0,Défaut réversible,Maladie cardiaque,869,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,120,236,Non,Anomalie ST-T,178,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,870,1025,54.43414634146342,246.0,1025,526
+48,Femme,Douleur non-angineuse,130,275,Non,Anomalie ST-T,139,Non,0.2,Descendante,0,Défaut réversible,Maladie cardiaque,871,1025,54.43414634146342,246.0,1025,526
+39,Homme,Douleur non-angineuse,140,321,Non,Normal,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,872,1025,54.43414634146342,246.0,1025,526
+64,Homme,Asymptomatique,170,227,Non,Normal,155,Non,0.6,Plate,0,Défaut grave,Maladie cardiaque,873,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,140,192,Non,Anomalie ST-T,148,Non,0.4,Plate,0,Défaut fixe,Maladie cardiaque,874,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,160,273,Non,Normal,125,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,875,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,130,206,Non,Normal,132,Oui,2.4,Plate,2,Défaut grave,Pas de maladie cardiaque,876,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,140,207,Non,Normal,138,Oui,1.9,Descendante,1,Défaut grave,Pas de maladie cardiaque,877,1025,54.43414634146342,246.0,1025,526
+43,Femme,Douleur non-angineuse,122,213,Non,Anomalie ST-T,165,Non,0.2,Plate,0,Défaut réversible,Maladie cardiaque,878,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,120,188,Non,Anomalie ST-T,113,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,879,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,138,271,Non,Normal,182,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,880,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,132,207,Non,Anomalie ST-T,168,Oui,0.0,Descendante,0,Défaut grave,Maladie cardiaque,881,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,154,232,Non,Normal,164,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,882,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,130,131,Non,Anomalie ST-T,115,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,883,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine typique,124,274,Non,Normal,166,Non,0.5,Plate,0,Défaut grave,Pas de maladie cardiaque,884,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,145,174,Non,Anomalie ST-T,125,Oui,2.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,885,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,165,289,Oui,Normal,124,Non,1.0,Plate,3,Défaut grave,Pas de maladie cardiaque,886,1025,54.43414634146342,246.0,1025,526
+61,Homme,Angine typique,120,260,Non,Anomalie ST-T,140,Oui,3.6,Plate,1,Défaut grave,Pas de maladie cardiaque,887,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,110,201,Non,Anomalie ST-T,126,Oui,1.5,Plate,0,Défaut fixe,Maladie cardiaque,888,1025,54.43414634146342,246.0,1025,526
+60,Femme,Angine typique,150,258,Non,Normal,157,Non,2.6,Plate,2,Défaut grave,Pas de maladie cardiaque,889,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,150,407,Non,Normal,154,Non,4.0,Plate,3,Défaut grave,Pas de maladie cardiaque,890,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,128,205,Non,Hypertrophie ventriculaire,130,Oui,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,891,1025,54.43414634146342,246.0,1025,526
+64,Femme,Angine typique,180,325,Non,Anomalie ST-T,154,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,892,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,239,Non,Anomalie ST-T,126,Oui,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,893,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,128,204,Oui,Anomalie ST-T,156,Oui,1.0,Plate,0,Normal,Pas de maladie cardiaque,894,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,299,Non,Anomalie ST-T,173,Oui,1.6,Descendante,0,Défaut grave,Pas de maladie cardiaque,895,1025,54.43414634146342,246.0,1025,526
+62,Femme,Douleur non-angineuse,130,263,Non,Anomalie ST-T,97,Non,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,896,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,178,270,Non,Normal,145,Non,4.2,Ascendante,0,Défaut grave,Maladie cardiaque,897,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,134,201,Non,Anomalie ST-T,158,Non,0.8,Descendante,1,Défaut réversible,Maladie cardiaque,898,1025,54.43414634146342,246.0,1025,526
+42,Femme,Angine typique,102,265,Non,Normal,122,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,899,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,135,234,Non,Anomalie ST-T,161,Non,0.5,Plate,0,Défaut grave,Maladie cardiaque,900,1025,54.43414634146342,246.0,1025,526
+61,Homme,Asymptomatique,134,234,Non,Anomalie ST-T,145,Non,2.6,Plate,2,Défaut réversible,Pas de maladie cardiaque,901,1025,54.43414634146342,246.0,1025,526
+42,Femme,Angine typique,102,265,Non,Normal,122,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,902,1025,54.43414634146342,246.0,1025,526
+62,Femme,Angine typique,140,268,Non,Normal,160,Non,3.6,Ascendante,2,Défaut réversible,Pas de maladie cardiaque,903,1025,54.43414634146342,246.0,1025,526
+59,Homme,Douleur non-angineuse,126,218,Oui,Anomalie ST-T,134,Non,2.2,Plate,1,Défaut fixe,Pas de maladie cardiaque,904,1025,54.43414634146342,246.0,1025,526
+55,Homme,Angine atypique,130,262,Non,Anomalie ST-T,155,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,905,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,120,246,Non,Normal,96,Oui,2.2,Ascendante,1,Défaut réversible,Pas de maladie cardiaque,906,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine typique,140,226,Non,Anomalie ST-T,178,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,907,1025,54.43414634146342,246.0,1025,526
+50,Femme,Angine atypique,120,244,Non,Anomalie ST-T,162,Non,1.1,Descendante,0,Défaut réversible,Maladie cardiaque,908,1025,54.43414634146342,246.0,1025,526
+62,Homme,Angine typique,120,267,Non,Anomalie ST-T,99,Oui,1.8,Plate,2,Défaut grave,Pas de maladie cardiaque,909,1025,54.43414634146342,246.0,1025,526
+50,Homme,Angine typique,144,200,Non,Normal,126,Oui,0.9,Plate,0,Défaut grave,Pas de maladie cardiaque,910,1025,54.43414634146342,246.0,1025,526
+50,Homme,Douleur non-angineuse,140,233,Non,Anomalie ST-T,163,Non,0.6,Plate,1,Défaut grave,Pas de maladie cardiaque,911,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine atypique,136,319,Oui,Normal,152,Non,0.0,Descendante,2,Défaut réversible,Pas de maladie cardiaque,912,1025,54.43414634146342,246.0,1025,526
+35,Homme,Angine typique,120,198,Non,Anomalie ST-T,130,Oui,1.6,Plate,0,Défaut grave,Pas de maladie cardiaque,913,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,104,208,Non,Normal,148,Oui,3.0,Plate,0,Défaut réversible,Maladie cardiaque,914,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,112,212,Non,Normal,132,Oui,0.1,Descendante,1,Défaut réversible,Pas de maladie cardiaque,915,1025,54.43414634146342,246.0,1025,526
+46,Homme,Angine typique,120,249,Non,Normal,144,Non,0.8,Descendante,0,Défaut grave,Pas de maladie cardiaque,916,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,135,254,Non,Normal,127,Non,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,917,1025,54.43414634146342,246.0,1025,526
+47,Homme,Douleur non-angineuse,130,253,Non,Anomalie ST-T,179,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,918,1025,54.43414634146342,246.0,1025,526
+59,Homme,Asymptomatique,134,204,Non,Anomalie ST-T,162,Non,0.8,Descendante,2,Défaut réversible,Pas de maladie cardiaque,919,1025,54.43414634146342,246.0,1025,526
+38,Homme,Asymptomatique,120,231,Non,Anomalie ST-T,182,Oui,3.8,Plate,0,Défaut grave,Pas de maladie cardiaque,920,1025,54.43414634146342,246.0,1025,526
+39,Homme,Angine typique,118,219,Non,Anomalie ST-T,140,Non,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,921,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,146,218,Non,Anomalie ST-T,105,Non,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,922,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,120,263,Non,Anomalie ST-T,173,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,923,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,140,239,Non,Anomalie ST-T,160,Non,1.2,Descendante,0,Défaut réversible,Maladie cardiaque,924,1025,54.43414634146342,246.0,1025,526
+61,Femme,Angine typique,130,330,Non,Normal,169,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,925,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,130,131,Non,Anomalie ST-T,115,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,926,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,110,206,Non,Normal,108,Oui,0.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,927,1025,54.43414634146342,246.0,1025,526
+42,Homme,Douleur non-angineuse,120,240,Oui,Anomalie ST-T,194,Non,0.8,Ascendante,0,Défaut grave,Maladie cardiaque,928,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,124,266,Non,Normal,109,Oui,2.2,Plate,1,Défaut grave,Pas de maladie cardiaque,929,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,130,206,Non,Normal,132,Oui,2.4,Plate,2,Défaut grave,Pas de maladie cardiaque,930,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,135,254,Non,Normal,127,Non,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,931,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,152,223,Non,Anomalie ST-T,181,Non,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,932,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,140,308,Non,Normal,142,Non,1.5,Descendante,1,Défaut réversible,Maladie cardiaque,933,1025,54.43414634146342,246.0,1025,526
+38,Homme,Asymptomatique,120,231,Non,Anomalie ST-T,182,Oui,3.8,Plate,0,Défaut grave,Pas de maladie cardiaque,934,1025,54.43414634146342,246.0,1025,526
+42,Homme,Douleur non-angineuse,130,180,Non,Anomalie ST-T,150,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,935,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,120,240,Non,Anomalie ST-T,169,Non,0.0,Ascendante,0,Défaut réversible,Maladie cardiaque,936,1025,54.43414634146342,246.0,1025,526
+43,Homme,Douleur non-angineuse,130,315,Non,Anomalie ST-T,162,Non,1.9,Descendante,1,Défaut réversible,Maladie cardiaque,937,1025,54.43414634146342,246.0,1025,526
+64,Homme,Douleur non-angineuse,140,335,Non,Anomalie ST-T,158,Non,0.0,Descendante,0,Défaut réversible,Pas de maladie cardiaque,938,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,142,226,Non,Normal,111,Oui,0.0,Descendante,0,Défaut grave,Maladie cardiaque,939,1025,54.43414634146342,246.0,1025,526
+49,Femme,Angine atypique,134,271,Non,Anomalie ST-T,162,Non,0.0,Plate,0,Défaut réversible,Maladie cardiaque,940,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,140,241,Non,Anomalie ST-T,123,Oui,0.2,Plate,0,Défaut grave,Pas de maladie cardiaque,941,1025,54.43414634146342,246.0,1025,526
+52,Femme,Douleur non-angineuse,136,196,Non,Normal,169,Non,0.1,Plate,0,Défaut réversible,Maladie cardiaque,942,1025,54.43414634146342,246.0,1025,526
+69,Femme,Asymptomatique,140,239,Non,Anomalie ST-T,151,Non,1.8,Descendante,2,Défaut réversible,Maladie cardiaque,943,1025,54.43414634146342,246.0,1025,526
+65,Homme,Angine typique,120,177,Non,Anomalie ST-T,140,Non,0.4,Descendante,0,Défaut grave,Maladie cardiaque,944,1025,54.43414634146342,246.0,1025,526
+66,Femme,Angine typique,178,228,Oui,Anomalie ST-T,165,Oui,1.0,Plate,2,Défaut grave,Pas de maladie cardiaque,945,1025,54.43414634146342,246.0,1025,526
+56,Homme,Asymptomatique,120,193,Non,Normal,162,Non,1.9,Plate,0,Défaut grave,Maladie cardiaque,946,1025,54.43414634146342,246.0,1025,526
+67,Femme,Douleur non-angineuse,152,277,Non,Anomalie ST-T,172,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,947,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,160,201,Non,Anomalie ST-T,163,Non,0.0,Descendante,1,Défaut réversible,Maladie cardiaque,948,1025,54.43414634146342,246.0,1025,526
+70,Homme,Angine typique,145,174,Non,Anomalie ST-T,125,Oui,2.6,Ascendante,0,Défaut grave,Pas de maladie cardiaque,949,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,132,207,Non,Anomalie ST-T,168,Oui,0.0,Descendante,0,Défaut grave,Maladie cardiaque,950,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,160,286,Non,Normal,108,Oui,1.5,Plate,3,Défaut réversible,Pas de maladie cardiaque,951,1025,54.43414634146342,246.0,1025,526
+62,Femme,Douleur non-angineuse,130,263,Non,Anomalie ST-T,97,Non,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,952,1025,54.43414634146342,246.0,1025,526
+54,Femme,Douleur non-angineuse,135,304,Oui,Anomalie ST-T,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,953,1025,54.43414634146342,246.0,1025,526
+45,Femme,Angine typique,138,236,Non,Normal,152,Oui,0.2,Plate,0,Défaut réversible,Maladie cardiaque,954,1025,54.43414634146342,246.0,1025,526
+53,Femme,Angine typique,130,264,Non,Normal,143,Non,0.4,Plate,0,Défaut réversible,Maladie cardiaque,955,1025,54.43414634146342,246.0,1025,526
+62,Homme,Douleur non-angineuse,130,231,Non,Anomalie ST-T,146,Non,1.8,Plate,3,Défaut grave,Maladie cardiaque,956,1025,54.43414634146342,246.0,1025,526
+49,Femme,Angine typique,130,269,Non,Anomalie ST-T,163,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,957,1025,54.43414634146342,246.0,1025,526
+50,Homme,Douleur non-angineuse,140,233,Non,Anomalie ST-T,163,Non,0.6,Plate,1,Défaut grave,Pas de maladie cardiaque,958,1025,54.43414634146342,246.0,1025,526
+65,Femme,Douleur non-angineuse,140,417,Oui,Normal,157,Non,0.8,Descendante,1,Défaut réversible,Maladie cardiaque,959,1025,54.43414634146342,246.0,1025,526
+69,Femme,Asymptomatique,140,239,Non,Anomalie ST-T,151,Non,1.8,Descendante,2,Défaut réversible,Maladie cardiaque,960,1025,54.43414634146342,246.0,1025,526
+52,Femme,Douleur non-angineuse,136,196,Non,Normal,169,Non,0.1,Plate,0,Défaut réversible,Maladie cardiaque,961,1025,54.43414634146342,246.0,1025,526
+58,Femme,Angine typique,100,248,Non,Normal,122,Non,1.0,Plate,0,Défaut réversible,Maladie cardiaque,962,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,108,233,Oui,Anomalie ST-T,147,Non,0.1,Descendante,3,Défaut grave,Maladie cardiaque,963,1025,54.43414634146342,246.0,1025,526
+57,Femme,Angine typique,140,241,Non,Anomalie ST-T,123,Oui,0.2,Plate,0,Défaut grave,Pas de maladie cardiaque,964,1025,54.43414634146342,246.0,1025,526
+44,Femme,Douleur non-angineuse,108,141,Non,Anomalie ST-T,175,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,965,1025,54.43414634146342,246.0,1025,526
+76,Femme,Douleur non-angineuse,140,197,Non,Hypertrophie ventriculaire,116,Non,1.1,Plate,0,Défaut réversible,Maladie cardiaque,966,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,128,259,Non,Normal,130,Oui,3.0,Plate,2,Défaut grave,Pas de maladie cardiaque,967,1025,54.43414634146342,246.0,1025,526
+60,Femme,Douleur non-angineuse,120,178,Oui,Anomalie ST-T,96,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,968,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,140,203,Oui,Normal,155,Oui,3.1,Ascendante,0,Défaut grave,Pas de maladie cardiaque,969,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,120,325,Non,Anomalie ST-T,172,Non,0.2,Descendante,0,Défaut réversible,Maladie cardiaque,970,1025,54.43414634146342,246.0,1025,526
+38,Homme,Douleur non-angineuse,138,175,Non,Anomalie ST-T,173,Non,0.0,Descendante,4,Défaut réversible,Maladie cardiaque,971,1025,54.43414634146342,246.0,1025,526
+52,Homme,Douleur non-angineuse,172,199,Oui,Anomalie ST-T,162,Non,0.5,Descendante,0,Défaut grave,Maladie cardiaque,972,1025,54.43414634146342,246.0,1025,526
+52,Homme,Asymptomatique,118,186,Non,Normal,190,Non,0.0,Plate,0,Défaut fixe,Maladie cardiaque,973,1025,54.43414634146342,246.0,1025,526
+51,Homme,Douleur non-angineuse,125,245,Oui,Normal,166,Non,2.4,Plate,0,Défaut réversible,Maladie cardiaque,974,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,110,211,Non,Anomalie ST-T,161,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,975,1025,54.43414634146342,246.0,1025,526
+39,Homme,Angine typique,118,219,Non,Anomalie ST-T,140,Non,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,976,1025,54.43414634146342,246.0,1025,526
+63,Femme,Angine typique,108,269,Non,Anomalie ST-T,169,Oui,1.8,Plate,2,Défaut réversible,Pas de maladie cardiaque,977,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine atypique,128,205,Oui,Anomalie ST-T,184,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,978,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine typique,110,197,Non,Normal,177,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,979,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine typique,142,309,Non,Normal,147,Oui,0.0,Plate,3,Défaut grave,Pas de maladie cardiaque,980,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine typique,140,192,Non,Anomalie ST-T,148,Non,0.4,Plate,0,Défaut fixe,Maladie cardiaque,981,1025,54.43414634146342,246.0,1025,526
+39,Homme,Angine typique,118,219,Non,Anomalie ST-T,140,Non,1.2,Plate,0,Défaut grave,Pas de maladie cardiaque,982,1025,54.43414634146342,246.0,1025,526
+67,Femme,Angine typique,106,223,Non,Anomalie ST-T,142,Non,0.3,Descendante,2,Défaut réversible,Maladie cardiaque,983,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,128,263,Non,Anomalie ST-T,105,Oui,0.2,Plate,1,Défaut grave,Maladie cardiaque,984,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,135,234,Non,Anomalie ST-T,161,Non,0.5,Plate,0,Défaut grave,Maladie cardiaque,985,1025,54.43414634146342,246.0,1025,526
+62,Homme,Douleur non-angineuse,130,231,Non,Anomalie ST-T,146,Non,1.8,Plate,3,Défaut grave,Maladie cardiaque,986,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,180,327,Non,Hypertrophie ventriculaire,117,Oui,3.4,Plate,0,Défaut réversible,Pas de maladie cardiaque,987,1025,54.43414634146342,246.0,1025,526
+57,Homme,Angine atypique,154,232,Non,Normal,164,Non,0.0,Descendante,1,Défaut réversible,Pas de maladie cardiaque,988,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,140,293,Non,Normal,170,Non,1.2,Plate,2,Défaut grave,Pas de maladie cardiaque,989,1025,54.43414634146342,246.0,1025,526
+71,Femme,Angine atypique,160,302,Non,Anomalie ST-T,162,Non,0.4,Descendante,2,Défaut réversible,Maladie cardiaque,990,1025,54.43414634146342,246.0,1025,526
+56,Homme,Angine atypique,120,236,Non,Anomalie ST-T,178,Non,0.8,Descendante,0,Défaut réversible,Maladie cardiaque,991,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,117,230,Oui,Anomalie ST-T,160,Oui,1.4,Descendante,2,Défaut grave,Pas de maladie cardiaque,992,1025,54.43414634146342,246.0,1025,526
+50,Femme,Angine typique,110,254,Non,Normal,159,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,993,1025,54.43414634146342,246.0,1025,526
+43,Homme,Angine typique,132,247,Oui,Normal,143,Oui,0.1,Plate,4,Défaut grave,Pas de maladie cardiaque,994,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine typique,110,239,Non,Normal,142,Oui,1.2,Plate,1,Défaut grave,Pas de maladie cardiaque,995,1025,54.43414634146342,246.0,1025,526
+44,Homme,Angine atypique,120,263,Non,Anomalie ST-T,173,Non,0.0,Descendante,0,Défaut grave,Maladie cardiaque,996,1025,54.43414634146342,246.0,1025,526
+56,Femme,Angine typique,134,409,Non,Normal,150,Oui,1.9,Plate,2,Défaut grave,Pas de maladie cardiaque,997,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,120,188,Non,Anomalie ST-T,113,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,998,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine typique,136,315,Non,Anomalie ST-T,125,Oui,1.8,Plate,0,Défaut fixe,Pas de maladie cardiaque,999,1025,54.43414634146342,246.0,1025,526
+67,Homme,Angine typique,125,254,Oui,Anomalie ST-T,163,Non,0.2,Plate,2,Défaut grave,Pas de maladie cardiaque,1000,1025,54.43414634146342,246.0,1025,526
+64,Homme,Angine typique,145,212,Non,Normal,132,Non,2.0,Plate,2,Défaut fixe,Pas de maladie cardiaque,1001,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine typique,140,226,Non,Anomalie ST-T,178,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,1002,1025,54.43414634146342,246.0,1025,526
+66,Homme,Angine typique,112,212,Non,Normal,132,Oui,0.1,Descendante,1,Défaut réversible,Pas de maladie cardiaque,1003,1025,54.43414634146342,246.0,1025,526
+52,Homme,Angine typique,108,233,Oui,Anomalie ST-T,147,Non,0.1,Descendante,3,Défaut grave,Maladie cardiaque,1004,1025,54.43414634146342,246.0,1025,526
+51,Femme,Douleur non-angineuse,140,308,Non,Normal,142,Non,1.5,Descendante,1,Défaut réversible,Maladie cardiaque,1005,1025,54.43414634146342,246.0,1025,526
+55,Femme,Angine typique,128,205,Non,Hypertrophie ventriculaire,130,Oui,2.0,Plate,1,Défaut grave,Pas de maladie cardiaque,1006,1025,54.43414634146342,246.0,1025,526
+58,Homme,Douleur non-angineuse,140,211,Oui,Normal,165,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,1007,1025,54.43414634146342,246.0,1025,526
+56,Homme,Asymptomatique,120,193,Non,Normal,162,Non,1.9,Plate,0,Défaut grave,Maladie cardiaque,1008,1025,54.43414634146342,246.0,1025,526
+42,Homme,Angine atypique,120,295,Non,Anomalie ST-T,162,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,1009,1025,54.43414634146342,246.0,1025,526
+40,Homme,Angine typique,152,223,Non,Anomalie ST-T,181,Non,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,1010,1025,54.43414634146342,246.0,1025,526
+51,Homme,Angine typique,140,299,Non,Anomalie ST-T,173,Oui,1.6,Descendante,0,Défaut grave,Pas de maladie cardiaque,1011,1025,54.43414634146342,246.0,1025,526
+45,Homme,Angine atypique,128,308,Non,Normal,170,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,1012,1025,54.43414634146342,246.0,1025,526
+48,Homme,Angine atypique,110,229,Non,Anomalie ST-T,168,Non,1.0,Ascendante,0,Défaut grave,Pas de maladie cardiaque,1013,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,114,318,Non,Hypertrophie ventriculaire,140,Non,4.4,Ascendante,3,Défaut fixe,Pas de maladie cardiaque,1014,1025,54.43414634146342,246.0,1025,526
+44,Femme,Douleur non-angineuse,108,141,Non,Anomalie ST-T,175,Non,0.6,Plate,0,Défaut réversible,Maladie cardiaque,1015,1025,54.43414634146342,246.0,1025,526
+58,Homme,Angine typique,128,216,Non,Normal,131,Oui,2.2,Plate,3,Défaut grave,Pas de maladie cardiaque,1016,1025,54.43414634146342,246.0,1025,526
+65,Homme,Asymptomatique,138,282,Oui,Normal,174,Non,1.4,Plate,1,Défaut réversible,Pas de maladie cardiaque,1017,1025,54.43414634146342,246.0,1025,526
+53,Homme,Angine typique,123,282,Non,Anomalie ST-T,95,Oui,2.0,Plate,2,Défaut grave,Pas de maladie cardiaque,1018,1025,54.43414634146342,246.0,1025,526
+41,Homme,Angine typique,110,172,Non,Normal,158,Non,0.0,Descendante,0,Défaut grave,Pas de maladie cardiaque,1019,1025,54.43414634146342,246.0,1025,526
+47,Homme,Angine typique,112,204,Non,Anomalie ST-T,143,Non,0.1,Descendante,0,Défaut réversible,Maladie cardiaque,1020,1025,54.43414634146342,246.0,1025,526
+59,Homme,Angine atypique,140,221,Non,Anomalie ST-T,164,Oui,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,1021,1025,54.43414634146342,246.0,1025,526
+60,Homme,Angine typique,125,258,Non,Normal,141,Oui,2.8,Plate,1,Défaut grave,Pas de maladie cardiaque,1022,1025,54.43414634146342,246.0,1025,526
+47,Homme,Angine typique,110,275,Non,Normal,118,Oui,1.0,Plate,1,Défaut réversible,Pas de maladie cardiaque,1023,1025,54.43414634146342,246.0,1025,526
+50,Femme,Angine typique,110,254,Non,Normal,159,Non,0.0,Descendante,0,Défaut réversible,Maladie cardiaque,1024,1025,54.43414634146342,246.0,1025,526
+54,Homme,Angine typique,120,188,Non,Anomalie ST-T,113,Non,1.4,Plate,1,Défaut grave,Pas de maladie cardiaque,1025,1025,54.43414634146342,246.0,1025,526
